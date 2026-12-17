@@ -1,0 +1,3922 @@
+{
+  "generated_at": "2026-12-17T11:28:12.884059",
+  "ticker_signals": [
+    {
+      "ticker": "NOW",
+      "company": "ServiceNow",
+      "overview": "Earnings coverage leans constructive; top signal is 'ServiceNow's Contract Backlog Grows: Can It Sustain Revenue Growth?'.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "General",
+          "count": 3
+        },
+        {
+          "label": "Guidance",
+          "count": 2
+        },
+        {
+          "label": "Earnings",
+          "count": 1
+        },
+        {
+          "label": "Customer",
+          "count": 1
+        },
+        {
+          "label": "Macro",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "ServiceNow's Contract Backlog Grows: Can It Sustain Revenue Growth?",
+        "Enterprise Architecture Software Market Report 2026: Global Forecast to 2030 | Capitalize on 10.9% CAGR with IBM, Oracle, SAP, ServiceNow and Ardoq",
+        "AI-Enabled Managed Service Desk Market Forecast to Grow from $8.17 Billion (2027) to $18.62 Billion by 2032, Profiling ServiceNow, Microsoft, Freshworks & 26 Other Key Players"
+      ],
+      "risks": [
+        "Salesforce Sinks 24% in a Month, ServiceNow 24%, as AI Fears Hit Software. Time to Sell, or Load Up?"
+      ],
+      "top_clusters": [
+        {
+          "ticker": "NOW",
+          "company": "ServiceNow",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "positive",
+          "representative_title": "ServiceNow's Contract Backlog Grows: Can It Sustain Revenue Growth?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/servicenows-contract-backlog-grows-sustain-143900863.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-15T14:39:00+00:00",
+          "materiality_score": 30,
+          "catalyst": "ServiceNow's Contract Backlog Grows: Can It Sustain Revenue Growth?",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "ServiceNow's Contract Backlog Grows: Can It Sustain Revenue Growth?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/servicenows-contract-backlog-grows-sustain-143900863.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "NOW",
+          "company": "ServiceNow",
+          "event_type": "guidance",
+          "event_label": "Guidance",
+          "impact": "neutral",
+          "representative_title": "Enterprise Architecture Software Market Report 2026: Global Forecast to 2030 | Capitalize on 10.9% CAGR with IBM, Oracle, SAP, ServiceNow and Ardoq",
+          "representative_link": "https://finance.yahoo.com/technology/articles/enterprise-architecture-software-market-report-142900583.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-15T14:29:00+00:00",
+          "materiality_score": 29,
+          "catalyst": "Enterprise Architecture Software Market Report 2026: Global Forecast to 2030 | Capitalize on 10.9% CAGR with IBM, Oracle, SAP, ServiceNow and Ardoq",
+          "risk": "",
+          "theme_tags": [
+            "Enterprise software"
+          ],
+          "sources": [
+            {
+              "title": "Enterprise Architecture Software Market Report 2026: Global Forecast to 2030 | Capitalize on 10.9% CAGR with IBM, Oracle, SAP, ServiceNow and Ardoq",
+              "link": "https://finance.yahoo.com/technology/articles/enterprise-architecture-software-market-report-142900583.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "NOW",
+          "company": "ServiceNow",
+          "event_type": "guidance",
+          "event_label": "Guidance",
+          "impact": "neutral",
+          "representative_title": "AI-Enabled Managed Service Desk Market Forecast to Grow from $8.17 Billion (2027) to $18.62 Billion by 2032, Profiling ServiceNow, Microsoft, Freshworks & 26 Other Key Players",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/ai-enabled-managed-desk-market-194100162.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-15T19:41:00+00:00",
+          "materiality_score": 28,
+          "catalyst": "AI-Enabled Managed Service Desk Market Forecast to Grow from $8.17 Billion (2027) to $18.62 Billion by 2032, Profiling ServiceNow, Microsoft, Freshworks & 26 Other Key Players",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "AI-Enabled Managed Service Desk Market Forecast to Grow from $8.17 Billion (2027) to $18.62 Billion by 2032, Profiling ServiceNow, Microsoft, Freshworks & 26 Other Key Players",
+              "link": "https://finance.yahoo.com/technology/ai/articles/ai-enabled-managed-desk-market-194100162.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 30
+    },
+    {
+      "ticker": "CPSH",
+      "company": "CPS Technologies",
+      "overview": "Earnings coverage leans constructive; top signal is 'CPS Technologies Corp (CPSH) (Q2 2026) Earnings Call Highlights: Record Revenue and Strategic ...' with corroborating variants.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Earnings",
+          "count": 3
+        },
+        {
+          "label": "Product",
+          "count": 1
+        },
+        {
+          "label": "Regulation",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "CPS Technologies Corp (CPSH) (Q2 2026) Earnings Call Highlights: Record Revenue and Strategic ...",
+        "Is CPS Technologies (CPSH) Outperforming Other Computer and Technology Stocks This Year?",
+        "CPS Technologies Schedules Its Q3 Earnings Call"
+      ],
+      "risks": [
+        "CPS Technologies Secures Initial Defense Order for Tungsten Components"
+      ],
+      "top_clusters": [
+        {
+          "ticker": "CPSH",
+          "company": "CPS Technologies",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "positive",
+          "representative_title": "CPS Technologies Corp (CPSH) (Q2 2026) Earnings Call Highlights: Record Revenue and Strategic ...",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/cps-technologies-corp-cpsh-q2-010513160.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 4,
+          "latest_published": "2026-11-04T18:50:15+00:00",
+          "materiality_score": 28,
+          "catalyst": "CPS Technologies Corp (CPSH) (Q2 2026) Earnings Call Highlights: Record Revenue and Strategic ...",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "CPS Technologies Corp (CPSH) (Q2 2026) Earnings Call Highlights: Record Revenue and Strategic ...",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/cps-technologies-corp-cpsh-q2-010513160.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "CPS Technologies (CPSH) Q3 2026 Earnings Call Transcript",
+              "link": "https://www.fool.com/earnings/call-transcripts/2026/11/04/cps-technologies-cpsh-q3-2026-earnings-call-transcript/?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "fool.com"
+            },
+            {
+              "title": "CPS Technologies Q3 Earnings Call Highlights",
+              "link": "https://www.marketbeat.com/instant-alerts/transcript-cps-technologies-q3-earnings-call-highlights-2026-11-04/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "marketbeat.com"
+            },
+            {
+              "title": "CPS Technologies Corporation Q3 2026 Earnings Call Summary",
+              "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-cps-technologies-corporation-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "app.moby.co"
+            }
+          ]
+        },
+        {
+          "ticker": "CPSH",
+          "company": "CPS Technologies",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "Is CPS Technologies (CPSH) Outperforming Other Computer and Technology Stocks This Year?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/cps-technologies-cpsh-outperforming-other-134006978.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-03T13:40:06+00:00",
+          "materiality_score": 20,
+          "catalyst": "Is CPS Technologies (CPSH) Outperforming Other Computer and Technology Stocks This Year?",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Is CPS Technologies (CPSH) Outperforming Other Computer and Technology Stocks This Year?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/cps-technologies-cpsh-outperforming-other-134006978.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "CPSH",
+          "company": "CPS Technologies",
+          "event_type": "regulation",
+          "event_label": "Regulation",
+          "impact": "neutral",
+          "representative_title": "CPS Technologies Secures Initial Defense Order for Tungsten Components",
+          "representative_link": "https://finance.yahoo.com/technology/articles/cps-technologies-secures-initial-defense-120000061.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-08-31T12:00:00+00:00",
+          "materiality_score": 20,
+          "catalyst": "",
+          "risk": "CPS Technologies Secures Initial Defense Order for Tungsten Components",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "CPS Technologies Secures Initial Defense Order for Tungsten Components",
+              "link": "https://finance.yahoo.com/technology/articles/cps-technologies-secures-initial-defense-120000061.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 28
+    },
+    {
+      "ticker": "PENG",
+      "company": "Penguin Solutions",
+      "overview": "Earnings coverage leans constructive; top signal is 'Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?'.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Product",
+          "count": 6
+        },
+        {
+          "label": "Earnings",
+          "count": 2
+        }
+      ],
+      "catalysts": [
+        "Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?",
+        "Penguin Solutions Sets Conference Call for First Quarter Fiscal 2027 Results",
+        "Penguin Solutions Introduces CXL-Enabled DDR4 Module to Help Address Memory Shortages in AI Data Centers"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "PENG",
+          "company": "Penguin Solutions",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "positive",
+          "representative_title": "Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-record-backlog-sustain-133500599.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-11T13:35:00+00:00",
+          "materiality_score": 28,
+          "catalyst": "Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?",
+              "link": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-record-backlog-sustain-133500599.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "PENG",
+          "company": "Penguin Solutions",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "Penguin Solutions Sets Conference Call for First Quarter Fiscal 2027 Results",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-sets-conference-call-210500320.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-16T21:05:00+00:00",
+          "materiality_score": 26,
+          "catalyst": "Penguin Solutions Sets Conference Call for First Quarter Fiscal 2027 Results",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Penguin Solutions Sets Conference Call for First Quarter Fiscal 2027 Results",
+              "link": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-sets-conference-call-210500320.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "PENG",
+          "company": "Penguin Solutions",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "Penguin Solutions Introduces CXL-Enabled DDR4 Module to Help Address Memory Shortages in AI Data Centers",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-introduces-cxl-enabled-140000834.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-07T14:00:00+00:00",
+          "materiality_score": 24,
+          "catalyst": "Penguin Solutions Introduces CXL-Enabled DDR4 Module to Help Address Memory Shortages in AI Data Centers",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Penguin Solutions Introduces CXL-Enabled DDR4 Module to Help Address Memory Shortages in AI Data Centers",
+              "link": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-introduces-cxl-enabled-140000834.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 28
+    },
+    {
+      "ticker": "SIVE",
+      "company": "Sivers Semiconductors",
+      "overview": "Earnings coverage is mixed; top signal is 'Sivers Semiconductors AB (SIVEF) (Q3 2026) Earnings Call Highlights: $1. ...' with corroborating variants.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Earnings",
+          "count": 3
+        },
+        {
+          "label": "General",
+          "count": 2
+        },
+        {
+          "label": "Partnership",
+          "count": 1
+        },
+        {
+          "label": "Customer",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "Sivers Semiconductors AB (SIVEF) (Q3 2026) Earnings Call Highlights: $1. ...",
+        "Sivers Semiconductors Reports Q3 2026 Results and reaffirms Q4 2026 revenue inflection",
+        "Change of Date for Sivers Semiconductors' Q3 2026 Report and Invitation to Presentation"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "SIVE",
+          "company": "Sivers Semiconductors",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "Sivers Semiconductors AB (SIVEF) (Q3 2026) Earnings Call Highlights: $1. ...",
+          "representative_link": "https://finance.yahoo.com/technology/articles/sivers-semiconductors-ab-sivef-q3-192023329.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 2,
+          "latest_published": "2026-11-30T19:20:23+00:00",
+          "materiality_score": 27,
+          "catalyst": "Sivers Semiconductors AB (SIVEF) (Q3 2026) Earnings Call Highlights: $1. ...",
+          "risk": "",
+          "theme_tags": [
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Sivers Semiconductors AB (SIVEF) (Q3 2026) Earnings Call Highlights: $1. ...",
+              "link": "https://finance.yahoo.com/technology/articles/sivers-semiconductors-ab-sivef-q3-192023329.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "Sivers Semiconductors AB (SIVEF) (Q2 2026) Earnings Call Highlights: Pipeline Surges 268% to $1. ...",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/sivers-semiconductors-ab-sivef-q2-010113113.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "SIVE",
+          "company": "Sivers Semiconductors",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "Sivers Semiconductors Reports Q3 2026 Results and reaffirms Q4 2026 revenue inflection",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/sivers-semiconductors-reports-q3-2026-181800782.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-30T18:18:00+00:00",
+          "materiality_score": 26,
+          "catalyst": "Sivers Semiconductors Reports Q3 2026 Results and reaffirms Q4 2026 revenue inflection",
+          "risk": "",
+          "theme_tags": [
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Sivers Semiconductors Reports Q3 2026 Results and reaffirms Q4 2026 revenue inflection",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/sivers-semiconductors-reports-q3-2026-181800782.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "SIVE",
+          "company": "Sivers Semiconductors",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "Change of Date for Sivers Semiconductors' Q3 2026 Report and Invitation to Presentation",
+          "representative_link": "https://finance.yahoo.com/technology/articles/change-date-sivers-semiconductors-q3-172500533.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-20T17:25:00+00:00",
+          "materiality_score": 25,
+          "catalyst": "Change of Date for Sivers Semiconductors' Q3 2026 Report and Invitation to Presentation",
+          "risk": "",
+          "theme_tags": [
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Change of Date for Sivers Semiconductors' Q3 2026 Report and Invitation to Presentation",
+              "link": "https://finance.yahoo.com/technology/articles/change-date-sivers-semiconductors-q3-172500533.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 27
+    },
+    {
+      "ticker": "IFX",
+      "company": "Infineon Technologies",
+      "overview": "Guidance coverage is mixed; top signal is 'Asia-Pacific Industrial Embedded Systems Market Forecast to Grow from $13.5 Billion (2025) to $30.5 Billion by 2035, Profiling Advantech, Renesas Electronics, Infineon Technologies & 6 Other Key Players' with corroborating variants.",
+      "dominant_event": "Guidance",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Guidance",
+          "count": 1
+        },
+        {
+          "label": "Partnership",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "Asia-Pacific Industrial Embedded Systems Market Forecast to Grow from $13.5 Billion (2025) to $30.5 Billion by 2035, Profiling Advantech, Renesas Electronics, Infineon Technologies & 6 Other Key Players",
+        "Vector at CES 2027: Open Ecosystem Approach in Action"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "IFX",
+          "company": "Infineon Technologies",
+          "event_type": "guidance",
+          "event_label": "Guidance",
+          "impact": "neutral",
+          "representative_title": "Asia-Pacific Industrial Embedded Systems Market Forecast to Grow from $13.5 Billion (2025) to $30.5 Billion by 2035, Profiling Advantech, Renesas Electronics, Infineon Technologies & 6 Other Key Players",
+          "representative_link": "https://finance.yahoo.com/technology/articles/asia-pacific-industrial-embedded-systems-173000051.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 7,
+          "latest_published": "2026-12-15T17:30:00+00:00",
+          "materiality_score": 26,
+          "catalyst": "Asia-Pacific Industrial Embedded Systems Market Forecast to Grow from $13.5 Billion (2025) to $30.5 Billion by 2035, Profiling Advantech, Renesas Electronics, Infineon Technologies & 6 Other Key Players",
+          "risk": "",
+          "theme_tags": [
+            "Power and grid",
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Asia-Pacific Industrial Embedded Systems Market Forecast to Grow from $13.5 Billion (2025) to $30.5 Billion by 2035, Profiling Advantech, Renesas Electronics, Infineon Technologies & 6 Other Key Players",
+              "link": "https://finance.yahoo.com/technology/articles/asia-pacific-industrial-embedded-systems-173000051.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "Dedicated Microcontroller Market Forecast to Grow from $7.1 Billion (2027) to $12.2 Billion by 2035, Profiling NXP, Infineon Technologies, Microchip, STMicroelectronics & 2 Other Key Players",
+              "link": "https://finance.yahoo.com/technology/articles/dedicated-microcontroller-market-forecast-grow-144900062.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "Silicon Carbide Power Semiconductor Market Forecast to Grow from $3.41 Billion (2026) to $10.26 Billion by 2031, Profiling Infineon, STMicroelectronics, Wolfspeed & 17 Other Key Players",
+              "link": "https://finance.yahoo.com/technology/articles/silicon-carbide-power-semiconductor-market-155600908.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "Automotive Optoelectronics Market Forecast to Grow from $7.37 Billion (2026) to $10.64 Billion by 2030, Profiling Samsung Electronics, Sony, Valeo, Infineon & 16 Other Key Players",
+              "link": "https://finance.yahoo.com/technology/articles/automotive-optoelectronics-market-forecast-grow-141900812.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "IFX",
+          "company": "Infineon Technologies",
+          "event_type": "partnership",
+          "event_label": "Partnership",
+          "impact": "positive",
+          "representative_title": "Vector at CES 2027: Open Ecosystem Approach in Action",
+          "representative_link": "https://finance.yahoo.com/technology/articles/vector-ces-2027-open-ecosystem-185500393.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-16T18:55:00+00:00",
+          "materiality_score": 14,
+          "catalyst": "Vector at CES 2027: Open Ecosystem Approach in Action",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Vector at CES 2027: Open Ecosystem Approach in Action",
+              "link": "https://finance.yahoo.com/technology/articles/vector-ces-2027-open-ecosystem-185500393.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 26
+    },
+    {
+      "ticker": "AMBA",
+      "company": "Ambarella",
+      "overview": "Guidance coverage leans cautious; top signal is 'Ambarella (AMBA) Stock Fair Value Falls After Analysts Cut Targets On Weaker Guidance'.",
+      "dominant_event": "Guidance",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Guidance",
+          "count": 2
+        },
+        {
+          "label": "General",
+          "count": 2
+        },
+        {
+          "label": "Earnings",
+          "count": 1
+        },
+        {
+          "label": "Customer",
+          "count": 1
+        },
+        {
+          "label": "Product",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
+        "Ambarella (AMBA) Flags Memory Headwinds, Is It Still 43% Undervalued?",
+        "Ambarella Sees New Chips Driving Growth as Memory Costs Disrupt Orders"
+      ],
+      "risks": [
+        "Ambarella (AMBA) Stock Fair Value Falls After Analysts Cut Targets On Weaker Guidance",
+        "Morgan Stanley Downgrades Ambarella Stock After Disappointing Earnings Results"
+      ],
+      "top_clusters": [
+        {
+          "ticker": "AMBA",
+          "company": "Ambarella",
+          "event_type": "guidance",
+          "event_label": "Guidance",
+          "impact": "negative",
+          "representative_title": "Ambarella (AMBA) Stock Fair Value Falls After Analysts Cut Targets On Weaker Guidance",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/ambarella-amba-stock-fair-value-080809903.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-27T08:08:09+00:00",
+          "materiality_score": 25,
+          "catalyst": "",
+          "risk": "Ambarella (AMBA) Stock Fair Value Falls After Analysts Cut Targets On Weaker Guidance",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Ambarella (AMBA) Stock Fair Value Falls After Analysts Cut Targets On Weaker Guidance",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/ambarella-amba-stock-fair-value-080809903.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "AMBA",
+          "company": "Ambarella",
+          "event_type": "guidance",
+          "event_label": "Guidance",
+          "impact": "neutral",
+          "representative_title": "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/ai-audio-video-soc-market-143800907.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-09T14:38:00+00:00",
+          "materiality_score": 24,
+          "catalyst": "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
+              "link": "https://finance.yahoo.com/technology/ai/articles/ai-audio-video-soc-market-143800907.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "AMBA",
+          "company": "Ambarella",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "negative",
+          "representative_title": "Morgan Stanley Downgrades Ambarella Stock After Disappointing Earnings Results",
+          "representative_link": "https://www.barchart.com/story/news/9010224/morgan-stanley-downgrades-ambarella-stock-after-disappointing-earnings-results?.tsrc=rss",
+          "source_domain": "barchart.com",
+          "source_quality_label": "Secondary",
+          "cluster_size": 1,
+          "latest_published": "2026-11-25T21:19:45+00:00",
+          "materiality_score": 23,
+          "catalyst": "",
+          "risk": "Morgan Stanley Downgrades Ambarella Stock After Disappointing Earnings Results",
+          "theme_tags": [
+            "Power and grid"
+          ],
+          "sources": [
+            {
+              "title": "Morgan Stanley Downgrades Ambarella Stock After Disappointing Earnings Results",
+              "link": "https://www.barchart.com/story/news/9010224/morgan-stanley-downgrades-ambarella-stock-after-disappointing-earnings-results?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "barchart.com"
+            }
+          ]
+        }
+      ],
+      "score": 25
+    },
+    {
+      "ticker": "AMSC",
+      "company": "American Superconductor",
+      "overview": "Earnings coverage leans constructive; top signal is 'American Superconductor Corp (AMSC) Q2 2026 Earnings Call Highlights: Record Revenue, Surging ...'.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Earnings",
+          "count": 4
+        },
+        {
+          "label": "General",
+          "count": 2
+        },
+        {
+          "label": "Customer",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "American Superconductor Corp (AMSC) Q2 2026 Earnings Call Highlights: Record Revenue, Surging ...",
+        "American Superconductor\u2019s (NASDAQ:AMSC) Q3 CY2026 sales beat estimates",
+        "American Superconductor (AMSC) Stock Could Be 35% Undervalued After Grid And Wind Growth"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "AMSC",
+          "company": "American Superconductor",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "positive",
+          "representative_title": "American Superconductor Corp (AMSC) Q2 2026 Earnings Call Highlights: Record Revenue, Surging ...",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/american-superconductor-corp-amsc-q2-231143121.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-05T23:11:43+00:00",
+          "materiality_score": 25,
+          "catalyst": "American Superconductor Corp (AMSC) Q2 2026 Earnings Call Highlights: Record Revenue, Surging ...",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "American Superconductor Corp (AMSC) Q2 2026 Earnings Call Highlights: Record Revenue, Surging ...",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/american-superconductor-corp-amsc-q2-231143121.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "AMSC",
+          "company": "American Superconductor",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "positive",
+          "representative_title": "American Superconductor\u2019s (NASDAQ:AMSC) Q3 CY2026 sales beat estimates",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/american-superconductor-nasdaq-amsc-q3-214340952.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-04T21:43:40+00:00",
+          "materiality_score": 23,
+          "catalyst": "American Superconductor\u2019s (NASDAQ:AMSC) Q3 CY2026 sales beat estimates",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "American Superconductor\u2019s (NASDAQ:AMSC) Q3 CY2026 sales beat estimates",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/american-superconductor-nasdaq-amsc-q3-214340952.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "AMSC",
+          "company": "American Superconductor",
+          "event_type": "customer",
+          "event_label": "Customer",
+          "impact": "positive",
+          "representative_title": "American Superconductor (AMSC) Stock Could Be 35% Undervalued After Grid And Wind Growth",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/american-superconductor-amsc-stock-could-071540505.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-13T07:15:40+00:00",
+          "materiality_score": 22,
+          "catalyst": "American Superconductor (AMSC) Stock Could Be 35% Undervalued After Grid And Wind Growth",
+          "risk": "",
+          "theme_tags": [
+            "Power and grid"
+          ],
+          "sources": [
+            {
+              "title": "American Superconductor (AMSC) Stock Could Be 35% Undervalued After Grid And Wind Growth",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/american-superconductor-amsc-stock-could-071540505.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 25
+    },
+    {
+      "ticker": "XFAB",
+      "company": "X-FAB Silicon Foundries",
+      "overview": "Earnings coverage is mixed; top signal is 'X-FAB Silicon Foundries SE (XFABF) (Q2 2026) Earnings Call Highlights: Book-to-Bill Above 1. ...' with corroborating variants.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Earnings",
+          "count": 2
+        },
+        {
+          "label": "Analyst",
+          "count": 2
+        },
+        {
+          "label": "Partnership",
+          "count": 1
+        },
+        {
+          "label": "General",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "X-FAB Silicon Foundries SE (XFABF) (Q2 2026) Earnings Call Highlights: Book-to-Bill Above 1. ...",
+        "Navitas and X-FAB Announce Long-Term Strategic Partnership to Boost U.S. Domestic SiC Manufacturing for the Next-Gen AI Infrastructure Market",
+        "X-FAB Second Quarter 2026 Results"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "XFAB",
+          "company": "X-FAB Silicon Foundries",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "X-FAB Silicon Foundries SE (XFABF) (Q2 2026) Earnings Call Highlights: Book-to-Bill Above 1. ...",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/x-fab-silicon-foundries-se-030029789.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 2,
+          "latest_published": "2026-08-01T03:00:29+00:00",
+          "materiality_score": 25,
+          "catalyst": "X-FAB Silicon Foundries SE (XFABF) (Q2 2026) Earnings Call Highlights: Book-to-Bill Above 1. ...",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "X-FAB Silicon Foundries SE (XFABF) (Q2 2026) Earnings Call Highlights: Book-to-Bill Above 1. ...",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/x-fab-silicon-foundries-se-030029789.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "X-FAB Silicon Foundries SE (XFABF) Q4 2025 Earnings Call Highlights: Navigating Growth Amidst ...",
+              "link": "https://finance.yahoo.com/news/x-fab-silicon-foundries-se-010432347.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "XFAB",
+          "company": "X-FAB Silicon Foundries",
+          "event_type": "analyst",
+          "event_label": "Analyst",
+          "impact": "neutral",
+          "representative_title": "Looking At The Narrative For X FAB Silicon Foundries ENXTPA XFAB After Analyst Reset",
+          "representative_link": "https://finance.yahoo.com/news/looking-narrative-x-fab-silicon-151418246.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-01-08T15:14:18+00:00",
+          "materiality_score": 15,
+          "catalyst": "",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Looking At The Narrative For X FAB Silicon Foundries ENXTPA XFAB After Analyst Reset",
+              "link": "https://finance.yahoo.com/news/looking-narrative-x-fab-silicon-151418246.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "XFAB",
+          "company": "X-FAB Silicon Foundries",
+          "event_type": "analyst",
+          "event_label": "Analyst",
+          "impact": "neutral",
+          "representative_title": "What Analysts Think Is Shifting The Story For X-FAB Silicon Foundries Stock",
+          "representative_link": "https://finance.yahoo.com/news/analysts-think-shifting-story-x-130632526.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2025-12-25T13:06:32+00:00",
+          "materiality_score": 15,
+          "catalyst": "",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "What Analysts Think Is Shifting The Story For X-FAB Silicon Foundries Stock",
+              "link": "https://finance.yahoo.com/news/analysts-think-shifting-story-x-130632526.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 25
+    },
+    {
+      "ticker": "OUST",
+      "company": "Ouster",
+      "overview": "Regulation coverage leans cautious; top signal is 'University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity'.",
+      "dominant_event": "Regulation",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Regulation",
+          "count": 2
+        },
+        {
+          "label": "Earnings",
+          "count": 2
+        },
+        {
+          "label": "General",
+          "count": 2
+        },
+        {
+          "label": "Product",
+          "count": 1
+        },
+        {
+          "label": "Analyst",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "Does Earnings Beat Change The Bull Case For Ouster (OUST)?",
+        "Why Is Ouster (OUST) Down 0.8% Since Last Earnings Report?",
+        "Exyn Technologies Expands Commercial and Government Market Opportunities with Integration of Ouster's REV8 Native Color Lidar into Nexys Platform"
+      ],
+      "risks": [
+        "University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity",
+        "Ouster Secures Second Nashville Lidar Traffic Management Contract Covering 100 Additional Intersections"
+      ],
+      "top_clusters": [
+        {
+          "ticker": "OUST",
+          "company": "Ouster",
+          "event_type": "regulation",
+          "event_label": "Regulation",
+          "impact": "negative",
+          "representative_title": "University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/university-michigan-wins-usdot-federal-110000295.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-10T11:00:00+00:00",
+          "materiality_score": 24,
+          "catalyst": "",
+          "risk": "University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity",
+          "theme_tags": [
+            "Power and grid"
+          ],
+          "sources": [
+            {
+              "title": "University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity",
+              "link": "https://finance.yahoo.com/technology/ai/articles/university-michigan-wins-usdot-federal-110000295.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "OUST",
+          "company": "Ouster",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "positive",
+          "representative_title": "Does Earnings Beat Change The Bull Case For Ouster (OUST)?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/does-earnings-beat-change-bull-011312623.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-04T01:13:12+00:00",
+          "materiality_score": 24,
+          "catalyst": "Does Earnings Beat Change The Bull Case For Ouster (OUST)?",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Does Earnings Beat Change The Bull Case For Ouster (OUST)?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/does-earnings-beat-change-bull-011312623.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "OUST",
+          "company": "Ouster",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "Why Is Ouster (OUST) Down 0.8% Since Last Earnings Report?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/why-ouster-oust-down-0-153017799.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-03T15:30:17+00:00",
+          "materiality_score": 24,
+          "catalyst": "Why Is Ouster (OUST) Down 0.8% Since Last Earnings Report?",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Why Is Ouster (OUST) Down 0.8% Since Last Earnings Report?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/why-ouster-oust-down-0-153017799.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 24
+    },
+    {
+      "ticker": "TXN",
+      "company": "Texas Instruments",
+      "overview": "Regulation coverage leans cautious; top signal is 'Texas Instruments (TXN) Stock Could Be 21% Overvalued On Quantum Security News'.",
+      "dominant_event": "Regulation",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "General",
+          "count": 3
+        },
+        {
+          "label": "Earnings",
+          "count": 2
+        },
+        {
+          "label": "Regulation",
+          "count": 1
+        },
+        {
+          "label": "Product",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "SEALSQ Shares Fall 3.3% as Fourth-Quarter Revenue Expectations Narrow to $12 Million",
+        "These 5 Chip Stocks to Buy for 2027",
+        "LAES Stock Heads For Best Week Since December 2024: SEALSQ Sees Up To 93% Revenue Growth In 2027 As Post-Quantum Security Demand Builds"
+      ],
+      "risks": [
+        "Texas Instruments (TXN) Stock Could Be 21% Overvalued On Quantum Security News"
+      ],
+      "top_clusters": [
+        {
+          "ticker": "TXN",
+          "company": "Texas Instruments",
+          "event_type": "regulation",
+          "event_label": "Regulation",
+          "impact": "negative",
+          "representative_title": "Texas Instruments (TXN) Stock Could Be 21% Overvalued On Quantum Security News",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-txn-stock-could-111533354.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-11T11:15:33+00:00",
+          "materiality_score": 24,
+          "catalyst": "",
+          "risk": "Texas Instruments (TXN) Stock Could Be 21% Overvalued On Quantum Security News",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Texas Instruments (TXN) Stock Could Be 21% Overvalued On Quantum Security News",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-txn-stock-could-111533354.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "TXN",
+          "company": "Texas Instruments",
+          "event_type": "general",
+          "event_label": "General",
+          "impact": "neutral",
+          "representative_title": "New eBook From Mouser and Texas Instruments Reviews AI Data Center Infrastructure Challenges and Needs",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/ebook-mouser-texas-instruments-reviews-161200465.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-15T16:12:00+00:00",
+          "materiality_score": 17,
+          "catalyst": "",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "New eBook From Mouser and Texas Instruments Reviews AI Data Center Infrastructure Challenges and Needs",
+              "link": "https://finance.yahoo.com/technology/ai/articles/ebook-mouser-texas-instruments-reviews-161200465.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "TXN",
+          "company": "Texas Instruments",
+          "event_type": "general",
+          "event_label": "General",
+          "impact": "neutral",
+          "representative_title": "Do You Really Understand Texas Instruments Stock's Risk?",
+          "representative_link": "https://www.trefis.com/stock/txn/articles/634859/do-you-really-understand-texas-instruments-stock-s-risk/2026-12-15?.tsrc=rss",
+          "source_domain": "trefis.com",
+          "source_quality_label": "Secondary",
+          "cluster_size": 2,
+          "latest_published": "2026-12-15T18:00:37+00:00",
+          "materiality_score": 14,
+          "catalyst": "",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Do You Really Understand Texas Instruments Stock's Risk?",
+              "link": "https://www.trefis.com/stock/txn/articles/634859/do-you-really-understand-texas-instruments-stock-s-risk/2026-12-15?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "trefis.com"
+            },
+            {
+              "title": "1 Reason Texas Instruments Stock Could Outperform in 2027",
+              "link": "https://www.fool.com/investing/2026/12/14/1-reason-texas-instruments-stock-could-outperform-in-2027/?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "fool.com"
+            }
+          ]
+        }
+      ],
+      "score": 24
+    },
+    {
+      "ticker": "ASE",
+      "company": "ASE Technology Holding",
+      "overview": "Earnings coverage is mixed; top signal is 'ASE Technology Holding Co., Ltd. Announces Monthly Net Revenues*'.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Product",
+          "count": 4
+        },
+        {
+          "label": "General",
+          "count": 2
+        },
+        {
+          "label": "Earnings",
+          "count": 1
+        },
+        {
+          "label": "Analyst",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "ASE Technology Holding Co., Ltd. Announces Monthly Net Revenues*",
+        "Nebius Soars 8%, ASE Technology Holding Co. Up 8% as AI Stocks Rebound, Shrugging Off Baird\u2019s Target Cut",
+        "ASE Technology Poised for Healthy Growth: Should You Buy the Stock?"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "ASE",
+          "company": "ASE Technology Holding",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "ASE Technology Holding Co., Ltd. Announces Monthly Net Revenues*",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/ase-technology-holding-co-ltd-070000593.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-09T07:00:00+00:00",
+          "materiality_score": 24,
+          "catalyst": "ASE Technology Holding Co., Ltd. Announces Monthly Net Revenues*",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "ASE Technology Holding Co., Ltd. Announces Monthly Net Revenues*",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/ase-technology-holding-co-ltd-070000593.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "ASE",
+          "company": "ASE Technology Holding",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "Nebius Soars 8%, ASE Technology Holding Co. Up 8% as AI Stocks Rebound, Shrugging Off Baird\u2019s Target Cut",
+          "representative_link": "https://www.tikr.com/blog/nebius-soars-8-ase-technology-holding-co-up-8-as-ai-stocks-rebound-shrugging-off-bairds-target-cut?ref=yahoofinance&tlnk=yf-261216-2vqvf77j&.tsrc=rss",
+          "source_domain": "tikr.com",
+          "source_quality_label": "Secondary",
+          "cluster_size": 1,
+          "latest_published": "2026-12-16T19:38:58+00:00",
+          "materiality_score": 22,
+          "catalyst": "Nebius Soars 8%, ASE Technology Holding Co. Up 8% as AI Stocks Rebound, Shrugging Off Baird\u2019s Target Cut",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Nebius Soars 8%, ASE Technology Holding Co. Up 8% as AI Stocks Rebound, Shrugging Off Baird\u2019s Target Cut",
+              "link": "https://www.tikr.com/blog/nebius-soars-8-ase-technology-holding-co-up-8-as-ai-stocks-rebound-shrugging-off-bairds-target-cut?ref=yahoofinance&tlnk=yf-261216-2vqvf77j&.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "tikr.com"
+            }
+          ]
+        },
+        {
+          "ticker": "ASE",
+          "company": "ASE Technology Holding",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "ASE Technology Poised for Healthy Growth: Should You Buy the Stock?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/ase-technology-poised-healthy-growth-145900967.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-16T14:59:00+00:00",
+          "materiality_score": 18,
+          "catalyst": "ASE Technology Poised for Healthy Growth: Should You Buy the Stock?",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "ASE Technology Poised for Healthy Growth: Should You Buy the Stock?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/ase-technology-poised-healthy-growth-145900967.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 24
+    },
+    {
+      "ticker": "NVTS",
+      "company": "Navitas Semiconductor",
+      "overview": "Earnings coverage is mixed; top signal is 'Why Is Navitas Semiconductor (NVTS) Down 11.6% Since Last Earnings Report?'.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "General",
+          "count": 3
+        },
+        {
+          "label": "Earnings",
+          "count": 1
+        },
+        {
+          "label": "Regulation",
+          "count": 1
+        },
+        {
+          "label": "Partnership",
+          "count": 1
+        },
+        {
+          "label": "Analyst",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "Why Is Navitas Semiconductor (NVTS) Down 11.6% Since Last Earnings Report?",
+        "Navitas Semiconductor (NVTS) Stock Looks Rich Against Its Current Sales",
+        "Navitas and X-FAB Announce Long-Term Strategic Partnership to Boost U.S. Domestic SiC Manufacturing for the Next-Gen AI Infrastructure Market"
+      ],
+      "risks": [
+        "Sector Update: Tech Stocks Gain Late Afternoon"
+      ],
+      "top_clusters": [
+        {
+          "ticker": "NVTS",
+          "company": "Navitas Semiconductor",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "Why Is Navitas Semiconductor (NVTS) Down 11.6% Since Last Earnings Report?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/why-navitas-semiconductor-nvts-down-153017957.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-03T15:30:17+00:00",
+          "materiality_score": 24,
+          "catalyst": "Why Is Navitas Semiconductor (NVTS) Down 11.6% Since Last Earnings Report?",
+          "risk": "",
+          "theme_tags": [
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Why Is Navitas Semiconductor (NVTS) Down 11.6% Since Last Earnings Report?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/why-navitas-semiconductor-nvts-down-153017957.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "NVTS",
+          "company": "Navitas Semiconductor",
+          "event_type": "general",
+          "event_label": "General",
+          "impact": "positive",
+          "representative_title": "Navitas Semiconductor (NVTS) Stock Looks Rich Against Its Current Sales",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/navitas-semiconductor-nvts-stock-looks-121022348.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 2,
+          "latest_published": "2026-12-10T12:10:22+00:00",
+          "materiality_score": 20,
+          "catalyst": "Navitas Semiconductor (NVTS) Stock Looks Rich Against Its Current Sales",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure",
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Navitas Semiconductor (NVTS) Stock Looks Rich Against Its Current Sales",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/navitas-semiconductor-nvts-stock-looks-121022348.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "Navitas Semiconductor (NVTS) is Exploding Higher Ahead of Key Updates",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/navitas-semiconductor-nvts-exploding-higher-015842451.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "NVTS",
+          "company": "Navitas Semiconductor",
+          "event_type": "regulation",
+          "event_label": "Regulation",
+          "impact": "negative",
+          "representative_title": "Sector Update: Tech Stocks Gain Late Afternoon",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-gain-afternoon-203541309.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-15T20:35:41+00:00",
+          "materiality_score": 17,
+          "catalyst": "",
+          "risk": "Sector Update: Tech Stocks Gain Late Afternoon",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Sector Update: Tech Stocks Gain Late Afternoon",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-gain-afternoon-203541309.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 24
+    },
+    {
+      "ticker": "ADEA",
+      "company": "Adeia",
+      "overview": "Earnings coverage is mixed; top signal is 'Adeia (ADEA) Q3 2026 Earnings Call Transcript'.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Earnings",
+          "count": 1
+        },
+        {
+          "label": "Guidance",
+          "count": 1
+        },
+        {
+          "label": "Partnership",
+          "count": 1
+        },
+        {
+          "label": "General",
+          "count": 1
+        },
+        {
+          "label": "Macro",
+          "count": 1
+        },
+        {
+          "label": "Product",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "Adeia (ADEA) Q3 2026 Earnings Call Transcript",
+        "Adeia (ADEA) Cuts Guidance, Is The Stock Now A Bargain?",
+        "Adeia Renews Multi-Year IP License Agreement with Verizon"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "ADEA",
+          "company": "Adeia",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "Adeia (ADEA) Q3 2026 Earnings Call Transcript",
+          "representative_link": "https://www.fool.com/earnings/call-transcripts/2026/11/02/adeia-adea-q3-2026-earnings-call-transcript/?.tsrc=rss",
+          "source_domain": "fool.com",
+          "source_quality_label": "Secondary",
+          "cluster_size": 1,
+          "latest_published": "2026-11-03T04:28:39+00:00",
+          "materiality_score": 24,
+          "catalyst": "Adeia (ADEA) Q3 2026 Earnings Call Transcript",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Adeia (ADEA) Q3 2026 Earnings Call Transcript",
+              "link": "https://www.fool.com/earnings/call-transcripts/2026/11/02/adeia-adea-q3-2026-earnings-call-transcript/?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "fool.com"
+            }
+          ]
+        },
+        {
+          "ticker": "ADEA",
+          "company": "Adeia",
+          "event_type": "guidance",
+          "event_label": "Guidance",
+          "impact": "neutral",
+          "representative_title": "Adeia (ADEA) Cuts Guidance, Is The Stock Now A Bargain?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/adeia-adea-cuts-guidance-stock-070946459.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-07T07:09:46+00:00",
+          "materiality_score": 24,
+          "catalyst": "Adeia (ADEA) Cuts Guidance, Is The Stock Now A Bargain?",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Adeia (ADEA) Cuts Guidance, Is The Stock Now A Bargain?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/adeia-adea-cuts-guidance-stock-070946459.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "ADEA",
+          "company": "Adeia",
+          "event_type": "partnership",
+          "event_label": "Partnership",
+          "impact": "positive",
+          "representative_title": "Adeia Renews Multi-Year IP License Agreement with Verizon",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/adeia-renews-multi-ip-license-130500584.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 2,
+          "latest_published": "2026-12-16T13:05:00+00:00",
+          "materiality_score": 22,
+          "catalyst": "Adeia Renews Multi-Year IP License Agreement with Verizon",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Adeia Renews Multi-Year IP License Agreement with Verizon",
+              "link": "https://finance.yahoo.com/technology/ai/articles/adeia-renews-multi-ip-license-130500584.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "Adeia Enters into Multi-Year IP License Agreement with Rogers Communications",
+              "link": "https://finance.yahoo.com/media-advertising/articles/adeia-enters-multi-ip-license-130500994.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 24
+    },
+    {
+      "ticker": "SMCI",
+      "company": "Super Micro Computer",
+      "overview": "General coverage is mixed; top signal is 'Super Micro Computer (SMCI) Unveils High Density All Flash AI Storage Server'.",
+      "dominant_event": "General",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "General",
+          "count": 3
+        },
+        {
+          "label": "Earnings",
+          "count": 2
+        },
+        {
+          "label": "Management",
+          "count": 1
+        },
+        {
+          "label": "Product",
+          "count": 1
+        },
+        {
+          "label": "Analyst",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "Super Micro Soars 7%, Dell Up 5% as Jabil Sees AI Revenue \u201cUp an Impressive 92%\u201d",
+        "Super Micro\u2019s Quarterly Revenue Nearly Quadrupled. Its Stock Is Down 28% in 2026: Dead Money, or Due for a Bounce?",
+        "Super Micro Is Down 14% in a Week on the AI Selloff and China Chip Probes. Time to Load Up?"
+      ],
+      "risks": [
+        "The Market Says AI Capex Is \u201cBeing Downgraded for Next Year,\u201d per David Rosenberg. That Hits Growth and Nvidia"
+      ],
+      "top_clusters": [
+        {
+          "ticker": "SMCI",
+          "company": "Super Micro Computer",
+          "event_type": "general",
+          "event_label": "General",
+          "impact": "neutral",
+          "representative_title": "Super Micro Computer (SMCI) Unveils High Density All Flash AI Storage Server",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/super-micro-computer-smci-unveils-140837656.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-16T14:08:37+00:00",
+          "materiality_score": 23,
+          "catalyst": "",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Super Micro Computer (SMCI) Unveils High Density All Flash AI Storage Server",
+              "link": "https://finance.yahoo.com/technology/ai/articles/super-micro-computer-smci-unveils-140837656.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "SMCI",
+          "company": "Super Micro Computer",
+          "event_type": "general",
+          "event_label": "General",
+          "impact": "neutral",
+          "representative_title": "Can Super Micro Computer (SMCI) Turn 99.9% Uptime Into An AI Services Edge?",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/super-micro-computer-smci-turn-011457469.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-12T01:14:57+00:00",
+          "materiality_score": 21,
+          "catalyst": "",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Can Super Micro Computer (SMCI) Turn 99.9% Uptime Into An AI Services Edge?",
+              "link": "https://finance.yahoo.com/technology/ai/articles/super-micro-computer-smci-turn-011457469.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "SMCI",
+          "company": "Super Micro Computer",
+          "event_type": "general",
+          "event_label": "General",
+          "impact": "neutral",
+          "representative_title": "Super Micro Computer, Inc. (SMCI) is Attracting Investor Attention: Here is What You Should Know",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-inc-smci-130007610.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-15T13:00:07+00:00",
+          "materiality_score": 20,
+          "catalyst": "",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Super Micro Computer, Inc. (SMCI) is Attracting Investor Attention: Here is What You Should Know",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-inc-smci-130007610.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 23
+    },
+    {
+      "ticker": "HLIT",
+      "company": "Harmonic",
+      "overview": "Guidance coverage is mixed; top signal is 'Is Harmonic (HLIT) Still Trading At A Discount After Raised Outlook?'.",
+      "dominant_event": "Guidance",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "General",
+          "count": 3
+        },
+        {
+          "label": "Guidance",
+          "count": 1
+        },
+        {
+          "label": "Customer",
+          "count": 1
+        },
+        {
+          "label": "Analyst",
+          "count": 1
+        },
+        {
+          "label": "Product",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "Is Harmonic (HLIT) Still Trading At A Discount After Raised Outlook?",
+        "What Harmonic (HLIT)'s Earnings And Customer Win Means For Shareholders",
+        "TeleData Accelerates XGS-PON Service Rollout in Germany and Unifies its Network with Harmonic's cOS Broadband Platform"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "HLIT",
+          "company": "Harmonic",
+          "event_type": "guidance",
+          "event_label": "Guidance",
+          "impact": "neutral",
+          "representative_title": "Is Harmonic (HLIT) Still Trading At A Discount After Raised Outlook?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/harmonic-hlit-still-trading-discount-061702569.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-14T06:17:02+00:00",
+          "materiality_score": 23,
+          "catalyst": "Is Harmonic (HLIT) Still Trading At A Discount After Raised Outlook?",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Is Harmonic (HLIT) Still Trading At A Discount After Raised Outlook?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/harmonic-hlit-still-trading-discount-061702569.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "HLIT",
+          "company": "Harmonic",
+          "event_type": "customer",
+          "event_label": "Customer",
+          "impact": "positive",
+          "representative_title": "What Harmonic (HLIT)'s Earnings And Customer Win Means For Shareholders",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/harmonic-hlit-earnings-customer-win-021355568.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-13T02:13:55+00:00",
+          "materiality_score": 21,
+          "catalyst": "What Harmonic (HLIT)'s Earnings And Customer Win Means For Shareholders",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "What Harmonic (HLIT)'s Earnings And Customer Win Means For Shareholders",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/harmonic-hlit-earnings-customer-win-021355568.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "HLIT",
+          "company": "Harmonic",
+          "event_type": "general",
+          "event_label": "General",
+          "impact": "neutral",
+          "representative_title": "Harmonic (HLIT) Stock May Trade At A 29% Discount To Cash Flow",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/harmonic-hlit-stock-may-trade-080927888.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 2,
+          "latest_published": "2026-12-17T08:09:27+00:00",
+          "materiality_score": 21,
+          "catalyst": "",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Harmonic (HLIT) Stock May Trade At A 29% Discount To Cash Flow",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/harmonic-hlit-stock-may-trade-080927888.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "Harmonic (HLIT) Stock May Be 27% Undervalued On Future Cash Flow",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/harmonic-hlit-stock-may-27-002107093.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 23
+    },
+    {
+      "ticker": "AMPX",
+      "company": "Amprius Technologies",
+      "overview": "Guidance coverage is mixed; top signal is 'Amprius Technologies (AMPX) Lifted Its 2026 Outlook, Is It A Bargain?'.",
+      "dominant_event": "Guidance",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "General",
+          "count": 3
+        },
+        {
+          "label": "Guidance",
+          "count": 1
+        },
+        {
+          "label": "Customer",
+          "count": 1
+        },
+        {
+          "label": "Earnings",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "Amprius Technologies (AMPX) Lifted Its 2026 Outlook, Is It A Bargain?",
+        "How Amprius Technologies (AMPX) Is Winning Defense and LEV Contracts?",
+        "What Went Wrong With Amprius Technologies' Q3? Less Than You'd Think"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "AMPX",
+          "company": "Amprius Technologies",
+          "event_type": "guidance",
+          "event_label": "Guidance",
+          "impact": "neutral",
+          "representative_title": "Amprius Technologies (AMPX) Lifted Its 2026 Outlook, Is It A Bargain?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/amprius-technologies-ampx-lifted-2026-002133651.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-13T00:21:33+00:00",
+          "materiality_score": 23,
+          "catalyst": "Amprius Technologies (AMPX) Lifted Its 2026 Outlook, Is It A Bargain?",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Amprius Technologies (AMPX) Lifted Its 2026 Outlook, Is It A Bargain?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/amprius-technologies-ampx-lifted-2026-002133651.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "AMPX",
+          "company": "Amprius Technologies",
+          "event_type": "customer",
+          "event_label": "Customer",
+          "impact": "positive",
+          "representative_title": "How Amprius Technologies (AMPX) Is Winning Defense and LEV Contracts?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/amprius-technologies-ampx-winning-defense-161715249.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-30T16:17:15+00:00",
+          "materiality_score": 20,
+          "catalyst": "How Amprius Technologies (AMPX) Is Winning Defense and LEV Contracts?",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "How Amprius Technologies (AMPX) Is Winning Defense and LEV Contracts?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/amprius-technologies-ampx-winning-defense-161715249.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "AMPX",
+          "company": "Amprius Technologies",
+          "event_type": "general",
+          "event_label": "General",
+          "impact": "neutral",
+          "representative_title": "Here is Why Billionaires are Piling on Amprius Technologies (AMPX)",
+          "representative_link": "https://finance.yahoo.com/energy/articles/why-billionaires-piling-amprius-technologies-000234394.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 2,
+          "latest_published": "2026-12-03T00:02:34+00:00",
+          "materiality_score": 19,
+          "catalyst": "",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Here is Why Billionaires are Piling on Amprius Technologies (AMPX)",
+              "link": "https://finance.yahoo.com/energy/articles/why-billionaires-piling-amprius-technologies-000234394.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "Are Business Services Stocks Lagging  Amprius Technologies, Inc. (AMPX) This Year?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/business-services-stocks-lagging-amprius-134003597.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 23
+    },
+    {
+      "ticker": "AAOI",
+      "company": "Applied Optoelectronics",
+      "overview": "Product coverage leans constructive; top signal is 'Did Factory Delays Just Shift Applied Optoelectronics (AAOI) Investment Narrative?'.",
+      "dominant_event": "Product",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "General",
+          "count": 6
+        },
+        {
+          "label": "Product",
+          "count": 2
+        }
+      ],
+      "catalysts": [
+        "Did Factory Delays Just Shift Applied Optoelectronics (AAOI) Investment Narrative?",
+        "Applied Optoelectronics (AAOI) Flags U.S. Capacity Expansion Delays",
+        "3 AI Optical Connectivity Stocks Investors Are Watching After Amazon\u2019s Laser Chip Deal"
+      ],
+      "risks": [
+        "Applied Optoelectronics Sinks 8% Despite Piper Sandler\u2019s David O\u2019Connor Saying the Stock \u2018Discounts Too Much\u2019 at Current Levels"
+      ],
+      "top_clusters": [
+        {
+          "ticker": "AAOI",
+          "company": "Applied Optoelectronics",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "Did Factory Delays Just Shift Applied Optoelectronics (AAOI) Investment Narrative?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/did-factory-delays-just-shift-141117693.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-12T14:11:17+00:00",
+          "materiality_score": 21,
+          "catalyst": "Did Factory Delays Just Shift Applied Optoelectronics (AAOI) Investment Narrative?",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Did Factory Delays Just Shift Applied Optoelectronics (AAOI) Investment Narrative?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/did-factory-delays-just-shift-141117693.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "AAOI",
+          "company": "Applied Optoelectronics",
+          "event_type": "general",
+          "event_label": "General",
+          "impact": "positive",
+          "representative_title": "Applied Optoelectronics (AAOI) Flags U.S. Capacity Expansion Delays",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/applied-optoelectronics-aaoi-flags-u-121057187.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-12T12:10:57+00:00",
+          "materiality_score": 18,
+          "catalyst": "Applied Optoelectronics (AAOI) Flags U.S. Capacity Expansion Delays",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Applied Optoelectronics (AAOI) Flags U.S. Capacity Expansion Delays",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/applied-optoelectronics-aaoi-flags-u-121057187.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "AAOI",
+          "company": "Applied Optoelectronics",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "3 AI Optical Connectivity Stocks Investors Are Watching After Amazon\u2019s Laser Chip Deal",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/3-ai-optical-connectivity-stocks-151152052.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-16T15:11:52+00:00",
+          "materiality_score": 17,
+          "catalyst": "3 AI Optical Connectivity Stocks Investors Are Watching After Amazon\u2019s Laser Chip Deal",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure",
+            "Optical and photonics",
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "3 AI Optical Connectivity Stocks Investors Are Watching After Amazon\u2019s Laser Chip Deal",
+              "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-optical-connectivity-stocks-151152052.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 21
+    },
+    {
+      "ticker": "VICR",
+      "company": "Vicor",
+      "overview": "General coverage is mixed; top signal is 'Is Vicor (VICR) Still Undervalued, Or Are Cash Flows Priced In?'.",
+      "dominant_event": "General",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "General",
+          "count": 5
+        },
+        {
+          "label": "Partnership",
+          "count": 1
+        },
+        {
+          "label": "Guidance",
+          "count": 1
+        },
+        {
+          "label": "Earnings",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "Why Vicor\u2019s Patent Agreement Could Put AI Chip Rivals on the Defensive",
+        "DC-DC Switching Regulators Market Forecast to Grow from $2.27 Billion (2026) to $3.79 Billion by 2032, Profiling Texas Instruments, Analog Devices, Infineon, STMicroelectronics, Vicor & 19 Other Key Players",
+        "Can Capacity Expansion help Vicor Meet Rising AI Power Demand?"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "VICR",
+          "company": "Vicor",
+          "event_type": "general",
+          "event_label": "General",
+          "impact": "neutral",
+          "representative_title": "Is Vicor (VICR) Still Undervalued, Or Are Cash Flows Priced In?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/vicor-vicr-still-undervalued-cash-070939087.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-16T07:09:39+00:00",
+          "materiality_score": 20,
+          "catalyst": "",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Is Vicor (VICR) Still Undervalued, Or Are Cash Flows Priced In?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/vicor-vicr-still-undervalued-cash-070939087.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "VICR",
+          "company": "Vicor",
+          "event_type": "partnership",
+          "event_label": "Partnership",
+          "impact": "positive",
+          "representative_title": "Why Vicor\u2019s Patent Agreement Could Put AI Chip Rivals on the Defensive",
+          "representative_link": "https://finance.yahoo.com/m/3c36c3d0-9fec-31cd-abcc-bb876677c217/why-vicor%E2%80%99s-patent-agreement.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-01T15:04:00+00:00",
+          "materiality_score": 18,
+          "catalyst": "Why Vicor\u2019s Patent Agreement Could Put AI Chip Rivals on the Defensive",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure",
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Why Vicor\u2019s Patent Agreement Could Put AI Chip Rivals on the Defensive",
+              "link": "https://finance.yahoo.com/m/3c36c3d0-9fec-31cd-abcc-bb876677c217/why-vicor%E2%80%99s-patent-agreement.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "VICR",
+          "company": "Vicor",
+          "event_type": "guidance",
+          "event_label": "Guidance",
+          "impact": "neutral",
+          "representative_title": "DC-DC Switching Regulators Market Forecast to Grow from $2.27 Billion (2026) to $3.79 Billion by 2032, Profiling Texas Instruments, Analog Devices, Infineon, STMicroelectronics, Vicor & 19 Other Key Players",
+          "representative_link": "https://finance.yahoo.com/technology/articles/dc-dc-switching-regulators-market-141200005.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-11T14:12:00+00:00",
+          "materiality_score": 18,
+          "catalyst": "DC-DC Switching Regulators Market Forecast to Grow from $2.27 Billion (2026) to $3.79 Billion by 2032, Profiling Texas Instruments, Analog Devices, Infineon, STMicroelectronics, Vicor & 19 Other Key Players",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "DC-DC Switching Regulators Market Forecast to Grow from $2.27 Billion (2026) to $3.79 Billion by 2032, Profiling Texas Instruments, Analog Devices, Infineon, STMicroelectronics, Vicor & 19 Other Key Players",
+              "link": "https://finance.yahoo.com/technology/articles/dc-dc-switching-regulators-market-141200005.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 20
+    },
+    {
+      "ticker": "TSM",
+      "company": "Taiwan Semiconductor Manufacturing",
+      "overview": "Product coverage leans constructive; top signal is 'Elon Musk Said He\u2019d Buy \u2018All of Their Chips.\u2019 Now Samsung and TSMC Are Planning $156 Billion in Texas Investments'.",
+      "dominant_event": "Product",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Product",
+          "count": 7
+        },
+        {
+          "label": "Earnings",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "Elon Musk Said He\u2019d Buy \u2018All of Their Chips.\u2019 Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
+        "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
+        "AI Seen Driving \u201c75% of 2027 Earnings Growth\u201d at a 40% Discount to Rest of S&P, per Stephanie Aliaga"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "TSM",
+          "company": "Taiwan Semiconductor Manufacturing",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "Elon Musk Said He\u2019d Buy \u2018All of Their Chips.\u2019 Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
+          "representative_link": "https://www.benzinga.com/markets/prediction-markets/26/12/64231210/samsung-tsmc-texas-chip-investment?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "source_domain": "benzinga.com",
+          "source_quality_label": "Secondary",
+          "cluster_size": 1,
+          "latest_published": "2026-12-16T21:02:07+00:00",
+          "materiality_score": 20,
+          "catalyst": "Elon Musk Said He\u2019d Buy \u2018All of Their Chips.\u2019 Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure",
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Elon Musk Said He\u2019d Buy \u2018All of Their Chips.\u2019 Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
+              "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64231210/samsung-tsmc-texas-chip-investment?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "benzinga.com"
+            }
+          ]
+        },
+        {
+          "ticker": "TSM",
+          "company": "Taiwan Semiconductor Manufacturing",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
+          "representative_link": "https://finance.yahoo.com/technology/articles/nvidia-chip-deal-beneficiaries-tsmc-055158994.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-17T05:51:58+00:00",
+          "materiality_score": 19,
+          "catalyst": "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
+          "risk": "",
+          "theme_tags": [
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
+              "link": "https://finance.yahoo.com/technology/articles/nvidia-chip-deal-beneficiaries-tsmc-055158994.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "TSM",
+          "company": "Taiwan Semiconductor Manufacturing",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "positive",
+          "representative_title": "AI Seen Driving \u201c75% of 2027 Earnings Growth\u201d at a 40% Discount to Rest of S&P, per Stephanie Aliaga",
+          "representative_link": "https://www.tikr.com/blog/ai-seen-driving-75-of-2027-earnings-growth-at-a-40-discount-to-rest-of-sp-per-stephanie-aliaga?ref=yahoofinance&tlnk=yf-261217-c6vxx3ww&.tsrc=rss",
+          "source_domain": "tikr.com",
+          "source_quality_label": "Secondary",
+          "cluster_size": 1,
+          "latest_published": "2026-12-17T04:53:55+00:00",
+          "materiality_score": 18,
+          "catalyst": "AI Seen Driving \u201c75% of 2027 Earnings Growth\u201d at a 40% Discount to Rest of S&P, per Stephanie Aliaga",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "AI Seen Driving \u201c75% of 2027 Earnings Growth\u201d at a 40% Discount to Rest of S&P, per Stephanie Aliaga",
+              "link": "https://www.tikr.com/blog/ai-seen-driving-75-of-2027-earnings-growth-at-a-40-discount-to-rest-of-sp-per-stephanie-aliaga?ref=yahoofinance&tlnk=yf-261217-c6vxx3ww&.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "tikr.com"
+            }
+          ]
+        }
+      ],
+      "score": 20
+    },
+    {
+      "ticker": "SHMD",
+      "company": "SCHMID Group",
+      "overview": "Regulation coverage is mixed; top signal is 'SCHMID Group Secures Key Wet-Process Equipment Order for South Asia\u2019s First Glass Core Substrate Manufacturing Facility'.",
+      "dominant_event": "Regulation",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Earnings",
+          "count": 4
+        },
+        {
+          "label": "Regulation",
+          "count": 2
+        },
+        {
+          "label": "Partnership",
+          "count": 1
+        },
+        {
+          "label": "Guidance",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "SCHMID (SHMD) Nearly Tripled Revenue but Cut its Adjusted EBITDA Margin Outlook. Is China Growth Too Low-Margin?",
+        "SCHMID Group Maintains \u20ac100M-Plus Revenue Target but Cuts 2026 Margin Outlook",
+        "SCHMID Group Reaches Agreement on Significant Equipment Order to Support HDI Capacity Expansion in Malaysia"
+      ],
+      "risks": [
+        "SCHMID Group Secures Key Wet-Process Equipment Order for South Asia\u2019s First Glass Core Substrate Manufacturing Facility",
+        "SCHMID Group Secures Repeat Order Exceeding EUR 37 Million for Advanced HDI-ML and mSAP Equipment"
+      ],
+      "top_clusters": [
+        {
+          "ticker": "SHMD",
+          "company": "SCHMID Group",
+          "event_type": "regulation",
+          "event_label": "Regulation",
+          "impact": "neutral",
+          "representative_title": "SCHMID Group Secures Key Wet-Process Equipment Order for South Asia\u2019s First Glass Core Substrate Manufacturing Facility",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/schmid-group-secures-key-wet-131300204.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-09T13:13:00+00:00",
+          "materiality_score": 20,
+          "catalyst": "",
+          "risk": "SCHMID Group Secures Key Wet-Process Equipment Order for South Asia\u2019s First Glass Core Substrate Manufacturing Facility",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "SCHMID Group Secures Key Wet-Process Equipment Order for South Asia\u2019s First Glass Core Substrate Manufacturing Facility",
+              "link": "https://finance.yahoo.com/technology/ai/articles/schmid-group-secures-key-wet-131300204.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "SHMD",
+          "company": "SCHMID Group",
+          "event_type": "regulation",
+          "event_label": "Regulation",
+          "impact": "neutral",
+          "representative_title": "SCHMID Group Secures Repeat Order Exceeding EUR 37 Million for Advanced HDI-ML and mSAP Equipment",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/schmid-group-secures-repeat-order-213100785.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-07-07T21:31:00+00:00",
+          "materiality_score": 20,
+          "catalyst": "",
+          "risk": "SCHMID Group Secures Repeat Order Exceeding EUR 37 Million for Advanced HDI-ML and mSAP Equipment",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "SCHMID Group Secures Repeat Order Exceeding EUR 37 Million for Advanced HDI-ML and mSAP Equipment",
+              "link": "https://finance.yahoo.com/technology/ai/articles/schmid-group-secures-repeat-order-213100785.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "SHMD",
+          "company": "SCHMID Group",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "positive",
+          "representative_title": "SCHMID (SHMD) Nearly Tripled Revenue but Cut its Adjusted EBITDA Margin Outlook. Is China Growth Too Low-Margin?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/schmid-shmd-nearly-tripled-revenue-224914917.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-08-27T22:49:14+00:00",
+          "materiality_score": 20,
+          "catalyst": "SCHMID (SHMD) Nearly Tripled Revenue but Cut its Adjusted EBITDA Margin Outlook. Is China Growth Too Low-Margin?",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "SCHMID (SHMD) Nearly Tripled Revenue but Cut its Adjusted EBITDA Margin Outlook. Is China Growth Too Low-Margin?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/schmid-shmd-nearly-tripled-revenue-224914917.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 20
+    },
+    {
+      "ticker": "SMSN",
+      "company": "Samsung Electronics GDR",
+      "overview": "Earnings coverage is mixed; top signal is 'US Stock Futures Advance as AI Investment Announcements Support Technology Shares Ahead of Micron Earnings: Dow Jones, S&P, Nasdaq, Wall Street'.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "Medium",
+      "event_counts": [
+        {
+          "label": "General",
+          "count": 4
+        },
+        {
+          "label": "Product",
+          "count": 2
+        },
+        {
+          "label": "Earnings",
+          "count": 1
+        },
+        {
+          "label": "Macro",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "US Stock Futures Advance as AI Investment Announcements Support Technology Shares Ahead of Micron Earnings: Dow Jones, S&P, Nasdaq, Wall Street",
+        "Asia stocks rise on chipmaker gains; central bank decisions loom",
+        "Samsung increases US chipmaking investment to \u20ac123.6bn"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "SMSN",
+          "company": "Samsung Electronics GDR",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "US Stock Futures Advance as AI Investment Announcements Support Technology Shares Ahead of Micron Earnings: Dow Jones, S&P, Nasdaq, Wall Street",
+          "representative_link": "https://investorshub.advfn.com/market-news/article/42037/us-stock-futures-advance-as-ai-investment-announcements-support-technology-shares-ahead-of-micron-earnings-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+          "source_domain": "investorshub.advfn.com",
+          "source_quality_label": "Secondary",
+          "cluster_size": 1,
+          "latest_published": "2026-12-17T10:09:12+00:00",
+          "materiality_score": 16,
+          "catalyst": "US Stock Futures Advance as AI Investment Announcements Support Technology Shares Ahead of Micron Earnings: Dow Jones, S&P, Nasdaq, Wall Street",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "US Stock Futures Advance as AI Investment Announcements Support Technology Shares Ahead of Micron Earnings: Dow Jones, S&P, Nasdaq, Wall Street",
+              "link": "https://investorshub.advfn.com/market-news/article/42037/us-stock-futures-advance-as-ai-investment-announcements-support-technology-shares-ahead-of-micron-earnings-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "investorshub.advfn.com"
+            }
+          ]
+        },
+        {
+          "ticker": "SMSN",
+          "company": "Samsung Electronics GDR",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+          "representative_link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-17T03:52:05+00:00",
+          "materiality_score": 15,
+          "catalyst": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure",
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+              "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "SMSN",
+          "company": "Samsung Electronics GDR",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "Samsung increases US chipmaking investment to \u20ac123.6bn",
+          "representative_link": "https://www.euronews.com/2026/12/17/samsung-increases-us-chipmaking-investment-to-1236bn?.tsrc=rss",
+          "source_domain": "euronews.com",
+          "source_quality_label": "Secondary",
+          "cluster_size": 1,
+          "latest_published": "2026-12-17T10:22:47+00:00",
+          "materiality_score": 12,
+          "catalyst": "Samsung increases US chipmaking investment to \u20ac123.6bn",
+          "risk": "",
+          "theme_tags": [
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Samsung increases US chipmaking investment to \u20ac123.6bn",
+              "link": "https://www.euronews.com/2026/12/17/samsung-increases-us-chipmaking-investment-to-1236bn?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "euronews.com"
+            }
+          ]
+        }
+      ],
+      "score": 16
+    },
+    {
+      "ticker": "MRVL",
+      "company": "Marvell Technology",
+      "overview": "Earnings coverage is mixed; top signal is 'Jensen Huang Called Marvell \u201cthe Next Trillion Dollar Company.\u201d It\u2019s Up 77% in a Year. Take Profits, or Buy More?'.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "Medium",
+      "event_counts": [
+        {
+          "label": "Product",
+          "count": 4
+        },
+        {
+          "label": "General",
+          "count": 2
+        },
+        {
+          "label": "Earnings",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "Jensen Huang Called Marvell \u201cthe Next Trillion Dollar Company.\u201d It\u2019s Up 77% in a Year. Take Profits, or Buy More?",
+        "Memory Card Launch Could Change The Case For Penguin Solutions Stock",
+        "Lumentum Soars 8% With Marvell as China Says Trump Is \u201cWilling to Export More Chips\u201d"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "MRVL",
+          "company": "Marvell Technology",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "Jensen Huang Called Marvell \u201cthe Next Trillion Dollar Company.\u201d It\u2019s Up 77% in a Year. Take Profits, or Buy More?",
+          "representative_link": "https://www.tikr.com/blog/jensen-huang-called-marvell-the-next-trillion-dollar-company-its-up-77-in-a-year-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261216-x6wvp2wr&.tsrc=rss",
+          "source_domain": "tikr.com",
+          "source_quality_label": "Secondary",
+          "cluster_size": 1,
+          "latest_published": "2026-12-16T11:51:10+00:00",
+          "materiality_score": 15,
+          "catalyst": "Jensen Huang Called Marvell \u201cthe Next Trillion Dollar Company.\u201d It\u2019s Up 77% in a Year. Take Profits, or Buy More?",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Jensen Huang Called Marvell \u201cthe Next Trillion Dollar Company.\u201d It\u2019s Up 77% in a Year. Take Profits, or Buy More?",
+              "link": "https://www.tikr.com/blog/jensen-huang-called-marvell-the-next-trillion-dollar-company-its-up-77-in-a-year-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261216-x6wvp2wr&.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "tikr.com"
+            }
+          ]
+        },
+        {
+          "ticker": "MRVL",
+          "company": "Marvell Technology",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "Memory Card Launch Could Change The Case For Penguin Solutions Stock",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/memory-card-launch-could-change-232336713.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-16T23:23:36+00:00",
+          "materiality_score": 13,
+          "catalyst": "Memory Card Launch Could Change The Case For Penguin Solutions Stock",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Memory Card Launch Could Change The Case For Penguin Solutions Stock",
+              "link": "https://finance.yahoo.com/technology/ai/articles/memory-card-launch-could-change-232336713.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "MRVL",
+          "company": "Marvell Technology",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "Lumentum Soars 8% With Marvell as China Says Trump Is \u201cWilling to Export More Chips\u201d",
+          "representative_link": "https://www.tikr.com/blog/lumentum-soars-8-with-marvell-as-china-says-trump-is-willing-to-export-more-chips?ref=yahoofinance&tlnk=yf-261216-72932fjx&.tsrc=rss",
+          "source_domain": "tikr.com",
+          "source_quality_label": "Secondary",
+          "cluster_size": 2,
+          "latest_published": "2026-12-16T23:03:03+00:00",
+          "materiality_score": 13,
+          "catalyst": "Lumentum Soars 8% With Marvell as China Says Trump Is \u201cWilling to Export More Chips\u201d",
+          "risk": "",
+          "theme_tags": [
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Lumentum Soars 8% With Marvell as China Says Trump Is \u201cWilling to Export More Chips\u201d",
+              "link": "https://www.tikr.com/blog/lumentum-soars-8-with-marvell-as-china-says-trump-is-willing-to-export-more-chips?ref=yahoofinance&tlnk=yf-261216-72932fjx&.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "tikr.com"
+            },
+            {
+              "title": "Marvell Rises 5% as Chip Stocks Rally on Report of Trump\u2019s Willingness to Export More Chips to China",
+              "link": "https://www.tikr.com/blog/marvell-rises-5-as-chip-stocks-rally-on-report-of-trumps-willingness-to-export-more-chips-to-china?ref=yahoofinance&tlnk=yf-261216-r8q7rp26&.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "tikr.com"
+            }
+          ]
+        }
+      ],
+      "score": 15
+    },
+    {
+      "ticker": "LPK",
+      "company": "LPKF Laser & Electronics",
+      "overview": "Product coverage leans constructive; top signal is 'Bekaert launches a new Share Buyback Program'.",
+      "dominant_event": "Product",
+      "decision_relevance": "Low",
+      "event_counts": [
+        {
+          "label": "General",
+          "count": 7
+        },
+        {
+          "label": "Product",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "Bekaert launches a new Share Buyback Program",
+        "Bayer (XTRA:BAYN) Stock Looks Discounted Against Its Sales Base",
+        "FCC stock surges on 51% Aqualia stake sale to IFM"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "LPK",
+          "company": "LPKF Laser & Electronics",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "Bekaert launches a new Share Buyback Program",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/bekaert-launches-share-buyback-program-063000586.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-17T06:30:00+00:00",
+          "materiality_score": 13,
+          "catalyst": "Bekaert launches a new Share Buyback Program",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Bekaert launches a new Share Buyback Program",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/bekaert-launches-share-buyback-program-063000586.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "LPK",
+          "company": "LPKF Laser & Electronics",
+          "event_type": "general",
+          "event_label": "General",
+          "impact": "positive",
+          "representative_title": "Bayer (XTRA:BAYN) Stock Looks Discounted Against Its Sales Base",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/bayer-xtra-bayn-stock-looks-181456592.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-16T18:14:56+00:00",
+          "materiality_score": 11,
+          "catalyst": "Bayer (XTRA:BAYN) Stock Looks Discounted Against Its Sales Base",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Bayer (XTRA:BAYN) Stock Looks Discounted Against Its Sales Base",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/bayer-xtra-bayn-stock-looks-181456592.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "LPK",
+          "company": "LPKF Laser & Electronics",
+          "event_type": "general",
+          "event_label": "General",
+          "impact": "positive",
+          "representative_title": "FCC stock surges on 51% Aqualia stake sale to IFM",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/fcc-stock-surges-51-aqualia-092045371.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-17T09:20:45+00:00",
+          "materiality_score": 10,
+          "catalyst": "FCC stock surges on 51% Aqualia stake sale to IFM",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "FCC stock surges on 51% Aqualia stake sale to IFM",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/fcc-stock-surges-51-aqualia-092045371.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 13
+    }
+  ],
+  "signal_board": [
+    {
+      "ticker": "NOW",
+      "company": "ServiceNow",
+      "overview": "Earnings coverage leans constructive; top signal is 'ServiceNow's Contract Backlog Grows: Can It Sustain Revenue Growth?'.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "General",
+          "count": 3
+        },
+        {
+          "label": "Guidance",
+          "count": 2
+        },
+        {
+          "label": "Earnings",
+          "count": 1
+        },
+        {
+          "label": "Customer",
+          "count": 1
+        },
+        {
+          "label": "Macro",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "ServiceNow's Contract Backlog Grows: Can It Sustain Revenue Growth?",
+        "Enterprise Architecture Software Market Report 2026: Global Forecast to 2030 | Capitalize on 10.9% CAGR with IBM, Oracle, SAP, ServiceNow and Ardoq",
+        "AI-Enabled Managed Service Desk Market Forecast to Grow from $8.17 Billion (2027) to $18.62 Billion by 2032, Profiling ServiceNow, Microsoft, Freshworks & 26 Other Key Players"
+      ],
+      "risks": [
+        "Salesforce Sinks 24% in a Month, ServiceNow 24%, as AI Fears Hit Software. Time to Sell, or Load Up?"
+      ],
+      "top_clusters": [
+        {
+          "ticker": "NOW",
+          "company": "ServiceNow",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "positive",
+          "representative_title": "ServiceNow's Contract Backlog Grows: Can It Sustain Revenue Growth?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/servicenows-contract-backlog-grows-sustain-143900863.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-15T14:39:00+00:00",
+          "materiality_score": 30,
+          "catalyst": "ServiceNow's Contract Backlog Grows: Can It Sustain Revenue Growth?",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "ServiceNow's Contract Backlog Grows: Can It Sustain Revenue Growth?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/servicenows-contract-backlog-grows-sustain-143900863.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "NOW",
+          "company": "ServiceNow",
+          "event_type": "guidance",
+          "event_label": "Guidance",
+          "impact": "neutral",
+          "representative_title": "Enterprise Architecture Software Market Report 2026: Global Forecast to 2030 | Capitalize on 10.9% CAGR with IBM, Oracle, SAP, ServiceNow and Ardoq",
+          "representative_link": "https://finance.yahoo.com/technology/articles/enterprise-architecture-software-market-report-142900583.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-15T14:29:00+00:00",
+          "materiality_score": 29,
+          "catalyst": "Enterprise Architecture Software Market Report 2026: Global Forecast to 2030 | Capitalize on 10.9% CAGR with IBM, Oracle, SAP, ServiceNow and Ardoq",
+          "risk": "",
+          "theme_tags": [
+            "Enterprise software"
+          ],
+          "sources": [
+            {
+              "title": "Enterprise Architecture Software Market Report 2026: Global Forecast to 2030 | Capitalize on 10.9% CAGR with IBM, Oracle, SAP, ServiceNow and Ardoq",
+              "link": "https://finance.yahoo.com/technology/articles/enterprise-architecture-software-market-report-142900583.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "NOW",
+          "company": "ServiceNow",
+          "event_type": "guidance",
+          "event_label": "Guidance",
+          "impact": "neutral",
+          "representative_title": "AI-Enabled Managed Service Desk Market Forecast to Grow from $8.17 Billion (2027) to $18.62 Billion by 2032, Profiling ServiceNow, Microsoft, Freshworks & 26 Other Key Players",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/ai-enabled-managed-desk-market-194100162.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-15T19:41:00+00:00",
+          "materiality_score": 28,
+          "catalyst": "AI-Enabled Managed Service Desk Market Forecast to Grow from $8.17 Billion (2027) to $18.62 Billion by 2032, Profiling ServiceNow, Microsoft, Freshworks & 26 Other Key Players",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "AI-Enabled Managed Service Desk Market Forecast to Grow from $8.17 Billion (2027) to $18.62 Billion by 2032, Profiling ServiceNow, Microsoft, Freshworks & 26 Other Key Players",
+              "link": "https://finance.yahoo.com/technology/ai/articles/ai-enabled-managed-desk-market-194100162.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 30
+    },
+    {
+      "ticker": "CPSH",
+      "company": "CPS Technologies",
+      "overview": "Earnings coverage leans constructive; top signal is 'CPS Technologies Corp (CPSH) (Q2 2026) Earnings Call Highlights: Record Revenue and Strategic ...' with corroborating variants.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Earnings",
+          "count": 3
+        },
+        {
+          "label": "Product",
+          "count": 1
+        },
+        {
+          "label": "Regulation",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "CPS Technologies Corp (CPSH) (Q2 2026) Earnings Call Highlights: Record Revenue and Strategic ...",
+        "Is CPS Technologies (CPSH) Outperforming Other Computer and Technology Stocks This Year?",
+        "CPS Technologies Schedules Its Q3 Earnings Call"
+      ],
+      "risks": [
+        "CPS Technologies Secures Initial Defense Order for Tungsten Components"
+      ],
+      "top_clusters": [
+        {
+          "ticker": "CPSH",
+          "company": "CPS Technologies",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "positive",
+          "representative_title": "CPS Technologies Corp (CPSH) (Q2 2026) Earnings Call Highlights: Record Revenue and Strategic ...",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/cps-technologies-corp-cpsh-q2-010513160.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 4,
+          "latest_published": "2026-11-04T18:50:15+00:00",
+          "materiality_score": 28,
+          "catalyst": "CPS Technologies Corp (CPSH) (Q2 2026) Earnings Call Highlights: Record Revenue and Strategic ...",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "CPS Technologies Corp (CPSH) (Q2 2026) Earnings Call Highlights: Record Revenue and Strategic ...",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/cps-technologies-corp-cpsh-q2-010513160.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "CPS Technologies (CPSH) Q3 2026 Earnings Call Transcript",
+              "link": "https://www.fool.com/earnings/call-transcripts/2026/11/04/cps-technologies-cpsh-q3-2026-earnings-call-transcript/?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "fool.com"
+            },
+            {
+              "title": "CPS Technologies Q3 Earnings Call Highlights",
+              "link": "https://www.marketbeat.com/instant-alerts/transcript-cps-technologies-q3-earnings-call-highlights-2026-11-04/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "marketbeat.com"
+            },
+            {
+              "title": "CPS Technologies Corporation Q3 2026 Earnings Call Summary",
+              "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-cps-technologies-corporation-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "app.moby.co"
+            }
+          ]
+        },
+        {
+          "ticker": "CPSH",
+          "company": "CPS Technologies",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "Is CPS Technologies (CPSH) Outperforming Other Computer and Technology Stocks This Year?",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/cps-technologies-cpsh-outperforming-other-134006978.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-03T13:40:06+00:00",
+          "materiality_score": 20,
+          "catalyst": "Is CPS Technologies (CPSH) Outperforming Other Computer and Technology Stocks This Year?",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Is CPS Technologies (CPSH) Outperforming Other Computer and Technology Stocks This Year?",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/cps-technologies-cpsh-outperforming-other-134006978.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "CPSH",
+          "company": "CPS Technologies",
+          "event_type": "regulation",
+          "event_label": "Regulation",
+          "impact": "neutral",
+          "representative_title": "CPS Technologies Secures Initial Defense Order for Tungsten Components",
+          "representative_link": "https://finance.yahoo.com/technology/articles/cps-technologies-secures-initial-defense-120000061.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-08-31T12:00:00+00:00",
+          "materiality_score": 20,
+          "catalyst": "",
+          "risk": "CPS Technologies Secures Initial Defense Order for Tungsten Components",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "CPS Technologies Secures Initial Defense Order for Tungsten Components",
+              "link": "https://finance.yahoo.com/technology/articles/cps-technologies-secures-initial-defense-120000061.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 28
+    },
+    {
+      "ticker": "PENG",
+      "company": "Penguin Solutions",
+      "overview": "Earnings coverage leans constructive; top signal is 'Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?'.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Product",
+          "count": 6
+        },
+        {
+          "label": "Earnings",
+          "count": 2
+        }
+      ],
+      "catalysts": [
+        "Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?",
+        "Penguin Solutions Sets Conference Call for First Quarter Fiscal 2027 Results",
+        "Penguin Solutions Introduces CXL-Enabled DDR4 Module to Help Address Memory Shortages in AI Data Centers"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "PENG",
+          "company": "Penguin Solutions",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "positive",
+          "representative_title": "Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-record-backlog-sustain-133500599.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-11T13:35:00+00:00",
+          "materiality_score": 28,
+          "catalyst": "Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?",
+              "link": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-record-backlog-sustain-133500599.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "PENG",
+          "company": "Penguin Solutions",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "Penguin Solutions Sets Conference Call for First Quarter Fiscal 2027 Results",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-sets-conference-call-210500320.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-16T21:05:00+00:00",
+          "materiality_score": 26,
+          "catalyst": "Penguin Solutions Sets Conference Call for First Quarter Fiscal 2027 Results",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Penguin Solutions Sets Conference Call for First Quarter Fiscal 2027 Results",
+              "link": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-sets-conference-call-210500320.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "PENG",
+          "company": "Penguin Solutions",
+          "event_type": "product",
+          "event_label": "Product",
+          "impact": "positive",
+          "representative_title": "Penguin Solutions Introduces CXL-Enabled DDR4 Module to Help Address Memory Shortages in AI Data Centers",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-introduces-cxl-enabled-140000834.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-07T14:00:00+00:00",
+          "materiality_score": 24,
+          "catalyst": "Penguin Solutions Introduces CXL-Enabled DDR4 Module to Help Address Memory Shortages in AI Data Centers",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Penguin Solutions Introduces CXL-Enabled DDR4 Module to Help Address Memory Shortages in AI Data Centers",
+              "link": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-introduces-cxl-enabled-140000834.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 28
+    },
+    {
+      "ticker": "SIVE",
+      "company": "Sivers Semiconductors",
+      "overview": "Earnings coverage is mixed; top signal is 'Sivers Semiconductors AB (SIVEF) (Q3 2026) Earnings Call Highlights: $1. ...' with corroborating variants.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Earnings",
+          "count": 3
+        },
+        {
+          "label": "General",
+          "count": 2
+        },
+        {
+          "label": "Partnership",
+          "count": 1
+        },
+        {
+          "label": "Customer",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "Sivers Semiconductors AB (SIVEF) (Q3 2026) Earnings Call Highlights: $1. ...",
+        "Sivers Semiconductors Reports Q3 2026 Results and reaffirms Q4 2026 revenue inflection",
+        "Change of Date for Sivers Semiconductors' Q3 2026 Report and Invitation to Presentation"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "SIVE",
+          "company": "Sivers Semiconductors",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "Sivers Semiconductors AB (SIVEF) (Q3 2026) Earnings Call Highlights: $1. ...",
+          "representative_link": "https://finance.yahoo.com/technology/articles/sivers-semiconductors-ab-sivef-q3-192023329.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 2,
+          "latest_published": "2026-11-30T19:20:23+00:00",
+          "materiality_score": 27,
+          "catalyst": "Sivers Semiconductors AB (SIVEF) (Q3 2026) Earnings Call Highlights: $1. ...",
+          "risk": "",
+          "theme_tags": [
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Sivers Semiconductors AB (SIVEF) (Q3 2026) Earnings Call Highlights: $1. ...",
+              "link": "https://finance.yahoo.com/technology/articles/sivers-semiconductors-ab-sivef-q3-192023329.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "Sivers Semiconductors AB (SIVEF) (Q2 2026) Earnings Call Highlights: Pipeline Surges 268% to $1. ...",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/sivers-semiconductors-ab-sivef-q2-010113113.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "SIVE",
+          "company": "Sivers Semiconductors",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "Sivers Semiconductors Reports Q3 2026 Results and reaffirms Q4 2026 revenue inflection",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/sivers-semiconductors-reports-q3-2026-181800782.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-30T18:18:00+00:00",
+          "materiality_score": 26,
+          "catalyst": "Sivers Semiconductors Reports Q3 2026 Results and reaffirms Q4 2026 revenue inflection",
+          "risk": "",
+          "theme_tags": [
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Sivers Semiconductors Reports Q3 2026 Results and reaffirms Q4 2026 revenue inflection",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/sivers-semiconductors-reports-q3-2026-181800782.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "SIVE",
+          "company": "Sivers Semiconductors",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "Change of Date for Sivers Semiconductors' Q3 2026 Report and Invitation to Presentation",
+          "representative_link": "https://finance.yahoo.com/technology/articles/change-date-sivers-semiconductors-q3-172500533.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-20T17:25:00+00:00",
+          "materiality_score": 25,
+          "catalyst": "Change of Date for Sivers Semiconductors' Q3 2026 Report and Invitation to Presentation",
+          "risk": "",
+          "theme_tags": [
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Change of Date for Sivers Semiconductors' Q3 2026 Report and Invitation to Presentation",
+              "link": "https://finance.yahoo.com/technology/articles/change-date-sivers-semiconductors-q3-172500533.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 27
+    },
+    {
+      "ticker": "IFX",
+      "company": "Infineon Technologies",
+      "overview": "Guidance coverage is mixed; top signal is 'Asia-Pacific Industrial Embedded Systems Market Forecast to Grow from $13.5 Billion (2025) to $30.5 Billion by 2035, Profiling Advantech, Renesas Electronics, Infineon Technologies & 6 Other Key Players' with corroborating variants.",
+      "dominant_event": "Guidance",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Guidance",
+          "count": 1
+        },
+        {
+          "label": "Partnership",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "Asia-Pacific Industrial Embedded Systems Market Forecast to Grow from $13.5 Billion (2025) to $30.5 Billion by 2035, Profiling Advantech, Renesas Electronics, Infineon Technologies & 6 Other Key Players",
+        "Vector at CES 2027: Open Ecosystem Approach in Action"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "IFX",
+          "company": "Infineon Technologies",
+          "event_type": "guidance",
+          "event_label": "Guidance",
+          "impact": "neutral",
+          "representative_title": "Asia-Pacific Industrial Embedded Systems Market Forecast to Grow from $13.5 Billion (2025) to $30.5 Billion by 2035, Profiling Advantech, Renesas Electronics, Infineon Technologies & 6 Other Key Players",
+          "representative_link": "https://finance.yahoo.com/technology/articles/asia-pacific-industrial-embedded-systems-173000051.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 7,
+          "latest_published": "2026-12-15T17:30:00+00:00",
+          "materiality_score": 26,
+          "catalyst": "Asia-Pacific Industrial Embedded Systems Market Forecast to Grow from $13.5 Billion (2025) to $30.5 Billion by 2035, Profiling Advantech, Renesas Electronics, Infineon Technologies & 6 Other Key Players",
+          "risk": "",
+          "theme_tags": [
+            "Power and grid",
+            "Semiconductor supply chain"
+          ],
+          "sources": [
+            {
+              "title": "Asia-Pacific Industrial Embedded Systems Market Forecast to Grow from $13.5 Billion (2025) to $30.5 Billion by 2035, Profiling Advantech, Renesas Electronics, Infineon Technologies & 6 Other Key Players",
+              "link": "https://finance.yahoo.com/technology/articles/asia-pacific-industrial-embedded-systems-173000051.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "Dedicated Microcontroller Market Forecast to Grow from $7.1 Billion (2027) to $12.2 Billion by 2035, Profiling NXP, Infineon Technologies, Microchip, STMicroelectronics & 2 Other Key Players",
+              "link": "https://finance.yahoo.com/technology/articles/dedicated-microcontroller-market-forecast-grow-144900062.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "Silicon Carbide Power Semiconductor Market Forecast to Grow from $3.41 Billion (2026) to $10.26 Billion by 2031, Profiling Infineon, STMicroelectronics, Wolfspeed & 17 Other Key Players",
+              "link": "https://finance.yahoo.com/technology/articles/silicon-carbide-power-semiconductor-market-155600908.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "Automotive Optoelectronics Market Forecast to Grow from $7.37 Billion (2026) to $10.64 Billion by 2030, Profiling Samsung Electronics, Sony, Valeo, Infineon & 16 Other Key Players",
+              "link": "https://finance.yahoo.com/technology/articles/automotive-optoelectronics-market-forecast-grow-141900812.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "IFX",
+          "company": "Infineon Technologies",
+          "event_type": "partnership",
+          "event_label": "Partnership",
+          "impact": "positive",
+          "representative_title": "Vector at CES 2027: Open Ecosystem Approach in Action",
+          "representative_link": "https://finance.yahoo.com/technology/articles/vector-ces-2027-open-ecosystem-185500393.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-16T18:55:00+00:00",
+          "materiality_score": 14,
+          "catalyst": "Vector at CES 2027: Open Ecosystem Approach in Action",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Vector at CES 2027: Open Ecosystem Approach in Action",
+              "link": "https://finance.yahoo.com/technology/articles/vector-ces-2027-open-ecosystem-185500393.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 26
+    },
+    {
+      "ticker": "AMBA",
+      "company": "Ambarella",
+      "overview": "Guidance coverage leans cautious; top signal is 'Ambarella (AMBA) Stock Fair Value Falls After Analysts Cut Targets On Weaker Guidance'.",
+      "dominant_event": "Guidance",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Guidance",
+          "count": 2
+        },
+        {
+          "label": "General",
+          "count": 2
+        },
+        {
+          "label": "Earnings",
+          "count": 1
+        },
+        {
+          "label": "Customer",
+          "count": 1
+        },
+        {
+          "label": "Product",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
+        "Ambarella (AMBA) Flags Memory Headwinds, Is It Still 43% Undervalued?",
+        "Ambarella Sees New Chips Driving Growth as Memory Costs Disrupt Orders"
+      ],
+      "risks": [
+        "Ambarella (AMBA) Stock Fair Value Falls After Analysts Cut Targets On Weaker Guidance",
+        "Morgan Stanley Downgrades Ambarella Stock After Disappointing Earnings Results"
+      ],
+      "top_clusters": [
+        {
+          "ticker": "AMBA",
+          "company": "Ambarella",
+          "event_type": "guidance",
+          "event_label": "Guidance",
+          "impact": "negative",
+          "representative_title": "Ambarella (AMBA) Stock Fair Value Falls After Analysts Cut Targets On Weaker Guidance",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/ambarella-amba-stock-fair-value-080809903.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-27T08:08:09+00:00",
+          "materiality_score": 25,
+          "catalyst": "",
+          "risk": "Ambarella (AMBA) Stock Fair Value Falls After Analysts Cut Targets On Weaker Guidance",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "Ambarella (AMBA) Stock Fair Value Falls After Analysts Cut Targets On Weaker Guidance",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/ambarella-amba-stock-fair-value-080809903.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "AMBA",
+          "company": "Ambarella",
+          "event_type": "guidance",
+          "event_label": "Guidance",
+          "impact": "neutral",
+          "representative_title": "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
+          "representative_link": "https://finance.yahoo.com/technology/ai/articles/ai-audio-video-soc-market-143800907.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-12-09T14:38:00+00:00",
+          "materiality_score": 24,
+          "catalyst": "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
+          "risk": "",
+          "theme_tags": [
+            "AI infrastructure"
+          ],
+          "sources": [
+            {
+              "title": "AI Audio and Video SoC Market Forecast to Grow from $11.4 Billion (2025) to $160.0 Billion by 2032, Profiling Qualcomm, MediaTek, Ambarella, Broadcom & 16 Other Key Players",
+              "link": "https://finance.yahoo.com/technology/ai/articles/ai-audio-video-soc-market-143800907.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "AMBA",
+          "company": "Ambarella",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "negative",
+          "representative_title": "Morgan Stanley Downgrades Ambarella Stock After Disappointing Earnings Results",
+          "representative_link": "https://www.barchart.com/story/news/9010224/morgan-stanley-downgrades-ambarella-stock-after-disappointing-earnings-results?.tsrc=rss",
+          "source_domain": "barchart.com",
+          "source_quality_label": "Secondary",
+          "cluster_size": 1,
+          "latest_published": "2026-11-25T21:19:45+00:00",
+          "materiality_score": 23,
+          "catalyst": "",
+          "risk": "Morgan Stanley Downgrades Ambarella Stock After Disappointing Earnings Results",
+          "theme_tags": [
+            "Power and grid"
+          ],
+          "sources": [
+            {
+              "title": "Morgan Stanley Downgrades Ambarella Stock After Disappointing Earnings Results",
+              "link": "https://www.barchart.com/story/news/9010224/morgan-stanley-downgrades-ambarella-stock-after-disappointing-earnings-results?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "barchart.com"
+            }
+          ]
+        }
+      ],
+      "score": 25
+    },
+    {
+      "ticker": "AMSC",
+      "company": "American Superconductor",
+      "overview": "Earnings coverage leans constructive; top signal is 'American Superconductor Corp (AMSC) Q2 2026 Earnings Call Highlights: Record Revenue, Surging ...'.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Earnings",
+          "count": 4
+        },
+        {
+          "label": "General",
+          "count": 2
+        },
+        {
+          "label": "Customer",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "American Superconductor Corp (AMSC) Q2 2026 Earnings Call Highlights: Record Revenue, Surging ...",
+        "American Superconductor\u2019s (NASDAQ:AMSC) Q3 CY2026 sales beat estimates",
+        "American Superconductor (AMSC) Stock Could Be 35% Undervalued After Grid And Wind Growth"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "AMSC",
+          "company": "American Superconductor",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "positive",
+          "representative_title": "American Superconductor Corp (AMSC) Q2 2026 Earnings Call Highlights: Record Revenue, Surging ...",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/american-superconductor-corp-amsc-q2-231143121.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-05T23:11:43+00:00",
+          "materiality_score": 25,
+          "catalyst": "American Superconductor Corp (AMSC) Q2 2026 Earnings Call Highlights: Record Revenue, Surging ...",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "American Superconductor Corp (AMSC) Q2 2026 Earnings Call Highlights: Record Revenue, Surging ...",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/american-superconductor-corp-amsc-q2-231143121.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "AMSC",
+          "company": "American Superconductor",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "positive",
+          "representative_title": "American Superconductor\u2019s (NASDAQ:AMSC) Q3 CY2026 sales beat estimates",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/american-superconductor-nasdaq-amsc-q3-214340952.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-04T21:43:40+00:00",
+          "materiality_score": 23,
+          "catalyst": "American Superconductor\u2019s (NASDAQ:AMSC) Q3 CY2026 sales beat estimates",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "American Superconductor\u2019s (NASDAQ:AMSC) Q3 CY2026 sales beat estimates",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/american-superconductor-nasdaq-amsc-q3-214340952.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "AMSC",
+          "company": "American Superconductor",
+          "event_type": "customer",
+          "event_label": "Customer",
+          "impact": "positive",
+          "representative_title": "American Superconductor (AMSC) Stock Could Be 35% Undervalued After Grid And Wind Growth",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/american-superconductor-amsc-stock-could-071540505.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-11-13T07:15:40+00:00",
+          "materiality_score": 22,
+          "catalyst": "American Superconductor (AMSC) Stock Could Be 35% Undervalued After Grid And Wind Growth",
+          "risk": "",
+          "theme_tags": [
+            "Power and grid"
+          ],
+          "sources": [
+            {
+              "title": "American Superconductor (AMSC) Stock Could Be 35% Undervalued After Grid And Wind Growth",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/american-superconductor-amsc-stock-could-071540505.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 25
+    },
+    {
+      "ticker": "XFAB",
+      "company": "X-FAB Silicon Foundries",
+      "overview": "Earnings coverage is mixed; top signal is 'X-FAB Silicon Foundries SE (XFABF) (Q2 2026) Earnings Call Highlights: Book-to-Bill Above 1. ...' with corroborating variants.",
+      "dominant_event": "Earnings",
+      "decision_relevance": "High",
+      "event_counts": [
+        {
+          "label": "Earnings",
+          "count": 2
+        },
+        {
+          "label": "Analyst",
+          "count": 2
+        },
+        {
+          "label": "Partnership",
+          "count": 1
+        },
+        {
+          "label": "General",
+          "count": 1
+        }
+      ],
+      "catalysts": [
+        "X-FAB Silicon Foundries SE (XFABF) (Q2 2026) Earnings Call Highlights: Book-to-Bill Above 1. ...",
+        "Navitas and X-FAB Announce Long-Term Strategic Partnership to Boost U.S. Domestic SiC Manufacturing for the Next-Gen AI Infrastructure Market",
+        "X-FAB Second Quarter 2026 Results"
+      ],
+      "risks": [],
+      "top_clusters": [
+        {
+          "ticker": "XFAB",
+          "company": "X-FAB Silicon Foundries",
+          "event_type": "earnings",
+          "event_label": "Earnings",
+          "impact": "neutral",
+          "representative_title": "X-FAB Silicon Foundries SE (XFABF) (Q2 2026) Earnings Call Highlights: Book-to-Bill Above 1. ...",
+          "representative_link": "https://finance.yahoo.com/markets/stocks/articles/x-fab-silicon-foundries-se-030029789.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 2,
+          "latest_published": "2026-08-01T03:00:29+00:00",
+          "materiality_score": 25,
+          "catalyst": "X-FAB Silicon Foundries SE (XFABF) (Q2 2026) Earnings Call Highlights: Book-to-Bill Above 1. ...",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "X-FAB Silicon Foundries SE (XFABF) (Q2 2026) Earnings Call Highlights: Book-to-Bill Above 1. ...",
+              "link": "https://finance.yahoo.com/markets/stocks/articles/x-fab-silicon-foundries-se-030029789.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            },
+            {
+              "title": "X-FAB Silicon Foundries SE (XFABF) Q4 2025 Earnings Call Highlights: Navigating Growth Amidst ...",
+              "link": "https://finance.yahoo.com/news/x-fab-silicon-foundries-se-010432347.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "XFAB",
+          "company": "X-FAB Silicon Foundries",
+          "event_type": "analyst",
+          "event_label": "Analyst",
+          "impact": "neutral",
+          "representative_title": "Looking At The Narrative For X FAB Silicon Foundries ENXTPA XFAB After Analyst Reset",
+          "representative_link": "https://finance.yahoo.com/news/looking-narrative-x-fab-silicon-151418246.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2026-01-08T15:14:18+00:00",
+          "materiality_score": 15,
+          "catalyst": "",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "Looking At The Narrative For X FAB Silicon Foundries ENXTPA XFAB After Analyst Reset",
+              "link": "https://finance.yahoo.com/news/looking-narrative-x-fab-silicon-151418246.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        },
+        {
+          "ticker": "XFAB",
+          "company": "X-FAB Silicon Foundries",
+          "event_type": "analyst",
+          "event_label": "Analyst",
+          "impact": "neutral",
+          "representative_title": "What Analysts Think Is Shifting The Story For X-FAB Silicon Foundries Stock",
+          "representative_link": "https://finance.yahoo.com/news/analysts-think-shifting-story-x-130632526.html?.tsrc=rss",
+          "source_domain": "finance.yahoo.com",
+          "source_quality_label": "Core",
+          "cluster_size": 1,
+          "latest_published": "2025-12-25T13:06:32+00:00",
+          "materiality_score": 15,
+          "catalyst": "",
+          "risk": "",
+          "theme_tags": [],
+          "sources": [
+            {
+              "title": "What Analysts Think Is Shifting The Story For X-FAB Silicon Foundries Stock",
+              "link": "https://finance.yahoo.com/news/analysts-think-shifting-story-x-130632526.html?.tsrc=rss",
+              "source": "Yahoo Finance",
+              "domain": "finance.yahoo.com"
+            }
+          ]
+        }
+      ],
+      "score": 25
+    }
+  ],
+  "cross_themes": [
+    {
+      "theme": "AI infrastructure",
+      "tickers": [
+        "NOW",
+        "CPSH",
+        "PENG",
+        "AMBA",
+        "TXN",
+        "ASE",
+        "NVTS",
+        "ADEA",
+        "SMCI",
+        "HLIT",
+        "AMPX",
+        "AAOI",
+        "VICR",
+        "TSM",
+        "SMSN",
+        "LPK"
+      ],
+      "count": 16
+    },
+    {
+      "theme": "Semiconductor supply chain",
+      "tickers": [
+        "SIVE",
+        "IFX",
+        "NVTS",
+        "AAOI",
+        "VICR",
+        "TSM",
+        "SMSN",
+        "MRVL"
+      ],
+      "count": 8
+    },
+    {
+      "theme": "Power and grid",
+      "tickers": [
+        "IFX",
+        "AMBA",
+        "AMSC",
+        "OUST"
+      ],
+      "count": 4
+    }
+  ],
+  "top_risks": [
+    {
+      "ticker": "NOW",
+      "company": "ServiceNow",
+      "risk": "Salesforce Sinks 24% in a Month, ServiceNow 24%, as AI Fears Hit Software. Time to Sell, or Load Up?"
+    },
+    {
+      "ticker": "CPSH",
+      "company": "CPS Technologies",
+      "risk": "CPS Technologies Secures Initial Defense Order for Tungsten Components"
+    },
+    {
+      "ticker": "AMBA",
+      "company": "Ambarella",
+      "risk": "Ambarella (AMBA) Stock Fair Value Falls After Analysts Cut Targets On Weaker Guidance"
+    },
+    {
+      "ticker": "AMBA",
+      "company": "Ambarella",
+      "risk": "Morgan Stanley Downgrades Ambarella Stock After Disappointing Earnings Results"
+    },
+    {
+      "ticker": "OUST",
+      "company": "Ouster",
+      "risk": "University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity"
+    },
+    {
+      "ticker": "OUST",
+      "company": "Ouster",
+      "risk": "Ouster Secures Second Nashville Lidar Traffic Management Contract Covering 100 Additional Intersections"
+    },
+    {
+      "ticker": "TXN",
+      "company": "Texas Instruments",
+      "risk": "Texas Instruments (TXN) Stock Could Be 21% Overvalued On Quantum Security News"
+    },
+    {
+      "ticker": "NVTS",
+      "company": "Navitas Semiconductor",
+      "risk": "Sector Update: Tech Stocks Gain Late Afternoon"
+    },
+    {
+      "ticker": "SMCI",
+      "company": "Super Micro Computer",
+      "risk": "The Market Says AI Capex Is \u201cBeing Downgraded for Next Year,\u201d per David Rosenberg. That Hits Growth and Nvidia"
+    },
+    {
+      "ticker": "AAOI",
+      "company": "Applied Optoelectronics",
+      "risk": "Applied Optoelectronics Sinks 8% Despite Piper Sandler\u2019s David O\u2019Connor Saying the Stock \u2018Discounts Too Much\u2019 at Current Levels"
+    }
+  ],
+  "follow_up_questions": [
+    "What did management say on the latest NOW call about durability beyond this quarter?",
+    "Does the updated NOW outlook change the thesis time horizon or only near-term expectations?",
+    "What did management say on the latest CPSH call about durability beyond this quarter?",
+    "Does the updated NOW outlook change the thesis time horizon or only near-term expectations?",
+    "What did management say on the latest PENG call about durability beyond this quarter?",
+    "What did management say on the latest SIVE call about durability beyond this quarter?",
+    "What did management say on the latest SIVE call about durability beyond this quarter?",
+    "Does the updated IFX outlook change the thesis time horizon or only near-term expectations?"
+  ],
+  "sources": [
+    {
+      "ticker": "NOW",
+      "title": "ServiceNow's Contract Backlog Grows: Can It Sustain Revenue Growth?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/servicenows-contract-backlog-grows-sustain-143900863.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "NOW",
+      "title": "Enterprise Architecture Software Market Report 2026: Global Forecast to 2030 | Capitalize on 10.9% CAGR with IBM, Oracle, SAP, ServiceNow and Ardoq",
+      "link": "https://finance.yahoo.com/technology/articles/enterprise-architecture-software-market-report-142900583.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "CPSH",
+      "title": "CPS Technologies Corp (CPSH) (Q2 2026) Earnings Call Highlights: Record Revenue and Strategic ...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cps-technologies-corp-cpsh-q2-010513160.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "NOW",
+      "title": "AI-Enabled Managed Service Desk Market Forecast to Grow from $8.17 Billion (2027) to $18.62 Billion by 2032, Profiling ServiceNow, Microsoft, Freshworks & 26 Other Key Players",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-enabled-managed-desk-market-194100162.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "PENG",
+      "title": "Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-record-backlog-sustain-133500599.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "SIVE",
+      "title": "Sivers Semiconductors AB (SIVEF) (Q3 2026) Earnings Call Highlights: $1. ...",
+      "link": "https://finance.yahoo.com/technology/articles/sivers-semiconductors-ab-sivef-q3-192023329.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "SIVE",
+      "title": "Sivers Semiconductors Reports Q3 2026 Results and reaffirms Q4 2026 revenue inflection",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sivers-semiconductors-reports-q3-2026-181800782.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "IFX",
+      "title": "Asia-Pacific Industrial Embedded Systems Market Forecast to Grow from $13.5 Billion (2025) to $30.5 Billion by 2035, Profiling Advantech, Renesas Electronics, Infineon Technologies & 6 Other Key Players",
+      "link": "https://finance.yahoo.com/technology/articles/asia-pacific-industrial-embedded-systems-173000051.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "PENG",
+      "title": "Penguin Solutions Sets Conference Call for First Quarter Fiscal 2027 Results",
+      "link": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-sets-conference-call-210500320.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "AMBA",
+      "title": "Ambarella (AMBA) Stock Fair Value Falls After Analysts Cut Targets On Weaker Guidance",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ambarella-amba-stock-fair-value-080809903.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "SIVE",
+      "title": "Change of Date for Sivers Semiconductors' Q3 2026 Report and Invitation to Presentation",
+      "link": "https://finance.yahoo.com/technology/articles/change-date-sivers-semiconductors-q3-172500533.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "AMSC",
+      "title": "American Superconductor Corp (AMSC) Q2 2026 Earnings Call Highlights: Record Revenue, Surging ...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/american-superconductor-corp-amsc-q2-231143121.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "NOW",
+      "title": "Anthropic, Palo Alto Networks, Adobe, ServiceNow, and Databricks Lead Top Honors in Constellation Research's 2026 Enterprise Awards",
+      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-palo-alto-networks-adobe-170000714.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "XFAB",
+      "title": "X-FAB Silicon Foundries SE (XFABF) (Q2 2026) Earnings Call Highlights: Book-to-Bill Above 1. ...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/x-fab-silicon-foundries-se-030029789.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "OUST",
+      "title": "University of Michigan Wins USDOT Federal Grant for Next-Gen Intersection Safety System Utilizing Ouster BlueCity",
+      "link": "https://finance.yahoo.com/technology/ai/articles/university-michigan-wins-usdot-federal-110000295.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    },
+    {
+      "ticker": "OUST",
+      "title": "Does Earnings Beat Change The Bull Case For Ouster (OUST)?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/does-earnings-beat-change-bull-011312623.html?.tsrc=rss",
+      "quality": "Core",
+      "domain": "finance.yahoo.com"
+    }
+  ],
+  "earnings_calendar": [
+    {
+      "ticker": "PENG",
+      "company": "Penguin Solutions",
+      "earnings_date": "2027-01-05",
+      "display_date": "Jan 05",
+      "time_label": "After close",
+      "fiscal_quarter": "Nov/2026",
+      "eps_forecast": "$0.88",
+      "last_year_eps": "$0.36",
+      "calendar_url": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-05"
+    },
+    {
+      "ticker": "TSM",
+      "company": "Taiwan Semiconductor Manufacturing",
+      "earnings_date": "2027-01-21",
+      "display_date": "Jan 21",
+      "time_label": "Time not listed",
+      "fiscal_quarter": "Dec/2026",
+      "eps_forecast": "$5.17",
+      "last_year_eps": "$3.14",
+      "calendar_url": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-21"
+    },
+    {
+      "ticker": "TXN",
+      "company": "Texas Instruments",
+      "earnings_date": "2027-01-26",
+      "display_date": "Jan 26",
+      "time_label": "Time not listed",
+      "fiscal_quarter": "Dec/2026",
+      "eps_forecast": "$2.61",
+      "last_year_eps": "$1.27",
+      "calendar_url": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-26"
+    },
+    {
+      "ticker": "NOW",
+      "company": "ServiceNow",
+      "earnings_date": "2027-01-27",
+      "display_date": "Jan 27",
+      "time_label": "Time not listed",
+      "fiscal_quarter": "Dec/2026",
+      "eps_forecast": "$0.62",
+      "last_year_eps": "$0.52",
+      "calendar_url": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27"
+    },
+    {
+      "ticker": "SMCI",
+      "company": "Super Micro Computer",
+      "earnings_date": "2027-02-02",
+      "display_date": "Feb 02",
+      "time_label": "Time not listed",
+      "fiscal_quarter": "Dec/2026",
+      "eps_forecast": "$1.66",
+      "last_year_eps": "$0.56",
+      "calendar_url": "https://www.nasdaq.com/market-activity/earnings?date=2027-02-02"
+    }
+  ],
+  "overview": {
+    "summary_cards": [
+      {
+        "label": "High relevance",
+        "value": 20,
+        "detail": "names with the strongest new signal"
+      },
+      {
+        "label": "Catalysts",
+        "value": 68,
+        "detail": "constructive developments surfaced"
+      },
+      {
+        "label": "Risk flags",
+        "value": 10,
+        "detail": "negative or cautionary callouts"
+      },
+      {
+        "label": "Upcoming earnings",
+        "value": 5,
+        "detail": "tracked names with the next report date"
+      }
+    ],
+    "relevance_mix": [
+      {
+        "label": "High",
+        "count": 20,
+        "share": 87
+      },
+      {
+        "label": "Medium",
+        "count": 2,
+        "share": 9
+      },
+      {
+        "label": "Low",
+        "count": 1,
+        "share": 4
+      }
+    ],
+    "event_mix": [
+      {
+        "label": "Earnings",
+        "count": 11,
+        "share": 48
+      },
+      {
+        "label": "Guidance",
+        "count": 4,
+        "share": 17
+      },
+      {
+        "label": "Regulation",
+        "count": 3,
+        "share": 13
+      },
+      {
+        "label": "Product",
+        "count": 3,
+        "share": 13
+      },
+      {
+        "label": "General",
+        "count": 2,
+        "share": 9
+      }
+    ],
+    "theme_count": 3,
+    "cluster_count": 68
+  },
+  "fed_monitor": {}
+}
